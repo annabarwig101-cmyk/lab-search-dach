@@ -1,0 +1,9 @@
+streamlit
+folium
+requests
+fastapi
+uvicorn[standard]
+trafilatura
+tqdm
+ollama
+pydantic>=2

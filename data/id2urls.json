@@ -1,0 +1,3930 @@
+{
+ "way/26299559": [
+  "https://hu.hamburg.de"
+ ],
+ "way/28764703": [
+  "https://www.limbach-analytics.de/ueber-uns/standorte/leipzig/"
+ ],
+ "way/29112492": [
+  "https://www.imd-potsdam.de/"
+ ],
+ "way/32088123": [
+  "https://www.aesculabor-hamburg.de",
+  "https://www.aesculabor-hamburg.de/expertise/labormedizin.html"
+ ],
+ "way/39189765": [
+  "https://www.labor-riegel.de/"
+ ],
+ "way/45203987": [
+  "https://www.laboraerzte-sifi.de/"
+ ],
+ "way/65982526": [
+  "https://www.zlz.ch/",
+  "https://www.zlz.ch/patienteninformation",
+  "https://www.zlz.ch/ueber-uns/laborbereiche/notfalllabor-klinik-im-park",
+  "https://www.zlz.ch/ueber-uns/laborbereiche/haematologie"
+ ],
+ "way/69748729": [
+  "https://labor-leisch.at",
+  "https://labor-leisch.at/patientenbereich/faqs/",
+  "https://labor-leisch.at/patientenbereich/",
+  "https://labor-leisch.at/patientenbereich/blutzucker-belastungstest/"
+ ],
+ "way/84761324": [
+  "https://www.lorenzdental.de/standort-leipzig.php"
+ ],
+ "way/97779366": [
+  "https://mpi-muenster.mpg.de",
+  "https://www.mpi-muenster.mpg.de/15180/info",
+  "https://www.mpi-muenster.mpg.de/15298/patients",
+  "https://www.mpi-muenster.mpg.de/260323/20161214-azubipreis"
+ ],
+ "way/99323345": [
+  "http://www.dortmund.de/de/leben_in_dortmund/gesundheit/gesundheitsamt/kontakt_ga/"
+ ],
+ "way/104707161": [
+  "https://eurofinsgenomics.eu/",
+  "https://eurofinsgenomics.eu/de/eurofins-genomics/angebote-aktionen/gensynthese-angebot/",
+  "https://eurofinsgenomics.eu/de/eurofins-genomics/angebote-aktionen/testen-sie-unsere-services-kostenlos/",
+  "https://eurofinsgenomics.eu/de/eurofins-genomics/corporate-information/karriere/karriere-faqs/"
+ ],
+ "way/109508476": [
+  "http://www.bioscientia.de",
+  "https://www.bioscientia.de/analysenverzeichnis/praeanalytik/untersuchungsmaterialien/blutentnahme-bei-medikamentenbestimmungen/",
+  "https://www.bioscientia.de/bioscientia-newsletter/nipt-als-kostenguenstige-inhouse-leistung/",
+  "https://www.bioscientia.de/bioscientia-newsletter/patientinnen-brauchen-verstaendliche-und-serioese-informationen/"
+ ],
+ "way/112716445": [
+  "http://www.pathologie-re.de/",
+  "https://www.pathologie-re.de/patienteninformation/",
+  "https://www.pathologie-re.de/patienteninformationen/",
+  "https://www.pathologie-re.de/produkt/patientenaufkleber/"
+ ],
+ "way/142721382": [
+  "https://www.medaustron.at/",
+  "https://www.medaustron.at/beitrage/monatliches-info-seminar-info-kolloquium-partikeltherapie/",
+  "https://www.medaustron.at/faq/fragen-zur-patienten-administration/",
+  "https://www.medaustron.at/beitrage/1-000-krebspatientinnen-behandelt-vielversprechende-ergebnisse-der-ionentherapie/"
+ ],
+ "way/145813233": [
+  "https://lua.rlp.de",
+  "https://lua.rlp.de/karriere/chemielaborantin-/-chemielaborant",
+  "https://lua.rlp.de/karriere/gesundheitsfachschulen-fuer-pta-und-mtl/medizinische-technologinnen-und-technologen-fuer-laboratoriumsanalytik-mtl",
+  "https://lua.rlp.de/karriere/gesundheitsfachschulen-fuer-pta-und-mtl/medizinische-technologinnen-und-technologen-fuer-laboratoriumsanalytik-mtl/aufbaustudiengang-medizinische-biotechnologie"
+ ],
+ "way/158476721": [
+  "https://www.provita-arndt.de/"
+ ],
+ "way/168662228": [
+  "https://www.labor-krause.de/"
+ ],
+ "way/189898099": [
+  "https://www.riemser.com/"
+ ],
+ "way/193470519": [
+  "http://mykologie-experten.de/"
+ ],
+ "way/196703773": [
+  "https://www.laborkrone.de/",
+  "https://www.laborkrone.de/fuer-aerzte/leistungsverzeichnis/analysenverzeichnis/",
+  "https://www.laborkrone.de/fuer-aerzte/leistungsverzeichnis/kooperierende-laboratorien/",
+  "https://www.laborkrone.de/die-labor-praxis/syphilis-konsiliarlabor/"
+ ],
+ "way/196780572": [
+  "https://www.labor-krause.de/standorte/sylt/"
+ ],
+ "way/213844030": [
+  "https://b-c-l.de/",
+  "https://b-c-l.de/leistungen/",
+  "https://b-c-l.de/leistungen/analytik-lc-ms-hplc/",
+  "https://b-c-l.de/leistungen/biozid-wirksamkeit/"
+ ],
+ "way/226998152": [
+  "https://www.bav-institut.de/de",
+  "https://www.bav-institut.de/de/faqs/welche-probenmenge-wird-je-probe-fuer-die-unterschiedlichen-laboruntersuchungen-benoetigt",
+  "https://www.bav-institut.de/de/faqs/wie-sind-zusatzstoffe-im-zutatenverzeichnis-anzugeben",
+  "https://www.bav-institut.de/de/news/erweiterte-informationsrechte-der-verbraucher-ab-1-september-2012-gueltig-bav-info-nr-02-2012"
+ ],
+ "way/227521025": [
+  "https://www.laboklin.de/",
+  "https://laboklin.de/de-at/leistungen/haematologie-klin-chemie-endokrinologie/haematologie/blutbild/blutbild-gross/",
+  "https://laboklin.de/de-at/leistungen/haematologie-klin-chemie-endokrinologie/haematologie/blutbild/blutbild-klein/",
+  "https://laboklin.de/de-at/leistungen/haematologie-klin-chemie-endokrinologie/haematologie/blutbild/differentialblutbild/"
+ ],
+ "way/233192384": [
+  "https://www.labor-passau.de",
+  "https://www.labor-passau.de/fuer-praxisteams/informationen-fuer-ihre-patienten/gut-informiert/",
+  "https://www.labor-passau.de/fuer-praxisteams/informationen-fuer-ihre-patienten/",
+  "https://www.labor-passau.de/fuer-praxisteams/informationen-fuer-ihre-patienten/einfach-gemacht/"
+ ],
+ "node/292291033": [
+  "https://www.dentalcarre.de/"
+ ],
+ "way/322328074": [
+  "https://www.pohl-dental.de",
+  "https://www.pohl-dental.de/laborrundgang/",
+  "https://www.pohl-dental.de/leistungen/",
+  "https://www.pohl-dental.de/seminare/laborworkshop/"
+ ],
+ "way/375807043": [
+  "https://laborinstitut.at"
+ ],
+ "node/385105566": [
+  "https://hcapharma.de/"
+ ],
+ "way/408873975": [
+  "http://www.labor-waldenburg.de"
+ ],
+ "way/418257499": [
+  "https://www.labor-limbach.de/",
+  "https://www.labor-limbach.de/ihr-labor/angebote-fuer/fuer-patienten/osteoporose/",
+  "https://www.labor-limbach.de/ihr-labor/angebote-fuer/fuer-patienten/",
+  "https://www.labor-limbach.de/ihr-labor/angebote-fuer/fuer-patienten/alkohol-/-drogenscreening/"
+ ],
+ "way/465617806": [
+  "https://www.gba-group.com/hygienicum/"
+ ],
+ "way/485907752": [
+  "https://www.zahntechnik-krimphoff.de/",
+  "https://www.zahntechnik-krimphoff.de/leistungsuebersicht/",
+  "https://www.zahntechnik-krimphoff.de/leistungsuebersicht/implantologie",
+  "https://www.zahntechnik-krimphoff.de/leistungsuebersicht/kronen-und-bruecken"
+ ],
+ "way/644360040": [
+  "https://www.aolabor.de/",
+  "https://www.aolabor.com/news/details/preistransparenz-fuer-laboranalysen",
+  "https://www.aolabor.com/fuer-patienten",
+  "https://www.aolabor.com/news/details/das-labor-laeuft-50-km"
+ ],
+ "way/661211132": [
+  "https://www.imd-berlin.de/",
+  "https://www.imd-berlin.de/fachinformationen/diagnostikinformationen/300-399/383-gpcr-aak-bedeutung-bei-patienten-mit-post-covid-und-kritischer-vergleich-angebotener-messmethoden",
+  "https://www.imd-berlin.de/fachinformationen/diagnostikinformationen/400-499/406-osteoporose-in-der-gynaekologie-risikokonstellationen-differenzialdiagnostische-einordnung-und-labordiagnostik",
+  "https://www.imd-berlin.de/fachinformationen/diagnostikinformationen/400-499/408-osteoporose-als-komorbiditaet-internistischer-erkrankungen-differenzialdiagnostische-einordnung-und-gezielte-labordiagnostik"
+ ],
+ "way/717459273": [
+  "https://www.analab-taubmann.de/",
+  "https://www.analab-taubmann.de/infos-faq",
+  "https://www.analab-taubmann.de/leistungen"
+ ],
+ "way/733264870": [
+  "https://www.sbl-mv.de/neubau-eines-laborgeb%C3%A4udes-in-schwerin+2400+1054752?r=SBLV"
+ ],
+ "way/748622249": [
+  "https://www.wisplinghoff.de/",
+  "https://www.wisplinghoff.de/analysenverzeichnis/analyse?tx_braexternaldatawisplinghoff_extdata%5Banalysis%5D=12891%3D75451e2650508e22bc8fd56fa1111721",
+  "https://www.wisplinghoff.de/analysenverzeichnis/analyse?tx_braexternaldatawisplinghoff_extdata%5Banalysis%5D=12892%3Dc72b0d8654d0363ee029de951c87eaa0",
+  "https://www.wisplinghoff.de/analysenverzeichnis/analyse?tx_braexternaldatawisplinghoff_extdata%5Banalysis%5D=12893%3Df9f70ff57e582bfb8ac1c80222ade8ac"
+ ],
+ "way/867450639": [
+  "https://www.provivo-biosciences.com"
+ ],
+ "node/913083488": [
+  "https://labor-augsburg-mvz.de"
+ ],
+ "node/913083514": [
+  "https://labor-augsburg-mvz.de"
+ ],
+ "node/913083551": [
+  "https://labor-augsburg-mvz.de"
+ ],
+ "node/913083552": [
+  "https://labor-augsburg-mvz.de"
+ ],
+ "node/913083570": [
+  "https://labor-augsburg-mvz.de"
+ ],
+ "node/913083655": [
+  "https://labor-augsburg-mvz.de"
+ ],
+ "node/913083730": [
+  "https://labor-augsburg-mvz.de"
+ ],
+ "node/913083756": [
+  "https://labor-augsburg-mvz.de"
+ ],
+ "node/913083766": [
+  "https://labor-augsburg-mvz.de"
+ ],
+ "node/948754726": [
+  "https://www.labopart.de/"
+ ],
+ "way/1040602631": [
+  "https://www.ceva.de/ueber-ceva/Standort-Greifswald-Riems"
+ ],
+ "way/1049619808": [
+  "https://www.labors.at/",
+  "https://www.labors.at/patienten/downloads-informationen-fur-patientinnen-und-patienten/",
+  "https://www.labors.at/patienten/befundabfrage-fuer-patientinnen-und-patienten/",
+  "https://www.labors.at/patienten/ihre-e-laborcard/"
+ ],
+ "way/1085467121": [
+  "https://www.medizin-zentrum-dortmund.de/",
+  "https://www.medizin-zentrum-dortmund.de/de/endokrinologie-diabetologie-rheumatologie/aerzteinformation/laboranalytik/",
+  "https://www.medizin-zentrum-dortmund.de/de/endokrinologie-diabetologie-rheumatologie/patienteninformationen/",
+  "https://www.medizin-zentrum-dortmund.de/de/endokrinologie-diabetologie-rheumatologie/patienteninformationen/lokale-selbsthilfegruppen/"
+ ],
+ "way/1165180004": [
+  "https://www.labor-vidotto.at/",
+  "https://www.labor-vidotto.at/ein-kleiner-pieks-mit-grossem-informationsgewinn-was-ihr-blutbild-wirklich-verraet/",
+  "https://www.labor-vidotto.at/fuer-patienten/blutabnahme/",
+  "https://www.labor-vidotto.at/leistungen/analysenverzeichnis/"
+ ],
+ "node/1211202149": [
+  "https://www.millennium-diagnostik.at"
+ ],
+ "way/1282187795": [
+  "https://www.bnitm.de/labordiagnostik/service/nationales-referenzzentrum"
+ ],
+ "way/1380461546": [
+  "https://www.medlabor.at/",
+  "https://www.medlabor.at/service-fuer-patientinnen-patienten/",
+  "https://www.medlabor.at/2016/10/laboranforderung-einfach-und-sicher/",
+  "https://www.medlabor.at/catalogue/blutbild-ery-hb-hkt-2/"
+ ],
+ "node/1396396804": [
+  "https://labor28.de/",
+  "https://labor28.de/fuer-einsender/leistungen/analysenverzeichnis/blutbild-grosses-inkl-diff-blutbild-blutbild-grosses-inkl-diff-blutbild/",
+  "https://labor28.de/fuer-einsender/leistungen/analysenverzeichnis/early-onset-osteoporose-molekulargenetik-early-onset-osteoporose-molekulargenetik/",
+  "https://labor28.de/fachinformationen/laborinformationen/"
+ ],
+ "node/1434064979": [
+  "http://www.bioscientia.de",
+  "https://www.bioscientia.de/analysenverzeichnis/praeanalytik/untersuchungsmaterialien/blutentnahme-bei-medikamentenbestimmungen/",
+  "https://www.bioscientia.de/bioscientia-newsletter/nipt-als-kostenguenstige-inhouse-leistung/",
+  "https://www.bioscientia.de/bioscientia-newsletter/patientinnen-brauchen-verstaendliche-und-serioese-informationen/"
+ ],
+ "node/1747360345": [
+  "http://www.bioscientia.de",
+  "https://www.bioscientia.de/analysenverzeichnis/praeanalytik/untersuchungsmaterialien/blutentnahme-bei-medikamentenbestimmungen/",
+  "https://www.bioscientia.de/bioscientia-newsletter/nipt-als-kostenguenstige-inhouse-leistung/",
+  "https://www.bioscientia.de/bioscientia-newsletter/patientinnen-brauchen-verstaendliche-und-serioese-informationen/"
+ ],
+ "node/1933549809": [
+  "https://www.medizinisches-labor-wien.at/"
+ ],
+ "node/1973833127": [
+  "https://www.labor-dostal.at/",
+  "https://www.labor-dostal.at/fur-patienten/antrag-patientenportal/",
+  "https://www.labor-dostal.at/fur-patienten/laborbesuch/",
+  "https://www.labor-dostal.at/fur-patienten/"
+ ],
+ "node/2012376989": [
+  "https://www.mhh.de/lbb"
+ ],
+ "node/2429026760": [
+  "https://www.praenatal.com/",
+  "https://praenatal.com/geplante-aenderungen-bei-der-schwangerenvorsorge-was-patientinnen-jetzt-wissen-sollten/",
+  "https://praenatal.com/hebammen/unser-betreuungsangebot/",
+  "https://praenatal.com/kuerzung-der-humangenetischen-verguetung-gefaehrdet-die-patientenversorgung/"
+ ],
+ "node/2459143726": [
+  "https://www.labor-tiran.at/",
+  "https://www.labor-tiran.at/arztinformation/leistungsangebot-fuer-aerzte/",
+  "https://www.labor-tiran.at/patienteninformation/ausgewaehlte-privatleistungen/",
+  "https://www.labor-tiran.at/patienteninformation/faq/"
+ ],
+ "node/2469976287": [
+  "https://www.labor-tiran.at/",
+  "https://www.labor-tiran.at/arztinformation/leistungsangebot-fuer-aerzte/",
+  "https://www.labor-tiran.at/patienteninformation/ausgewaehlte-privatleistungen/",
+  "https://www.labor-tiran.at/patienteninformation/faq/"
+ ],
+ "node/2645670013": [
+  "https://tp-dental.de/",
+  "https://tp-dental.de/leistungen/"
+ ],
+ "node/2671785375": [
+  "https://www.cb-zahndesign.de"
+ ],
+ "node/2689466633": [
+  "http://www.dentallabor-schroeter.de/"
+ ],
+ "node/2865364797": [
+  "http://www.labor-habedank.de/6.html"
+ ],
+ "node/2968702343": [
+  "https://www.labors.at/",
+  "https://www.labors.at/patienten/downloads-informationen-fur-patientinnen-und-patienten/",
+  "https://www.labors.at/patienten/befundabfrage-fuer-patientinnen-und-patienten/",
+  "https://www.labors.at/patienten/ihre-e-laborcard/"
+ ],
+ "node/3068256975": [
+  "https://dentallabordworak.de/",
+  "https://dentallabordworak.de/ueber-uns/impressionen-aus-dem-labor/"
+ ],
+ "node/3238320610": [
+  "https://dna-diagnostik.hamburg",
+  "https://dna-diagnostik.hamburg/analysespektrum/chromosomenanalysen-allgemeine-informationen/",
+  "https://dna-diagnostik.hamburg/analysespektrum/hoerstoerungen-allgemeine-informationen/",
+  "https://dna-diagnostik.hamburg/experten/laborteam/"
+ ],
+ "node/3324417270": [
+  "http://www.pilzambulatorium.at"
+ ],
+ "node/3324417272": [
+  "http://www.pilzambulatorium.at"
+ ],
+ "node/3352730633": [
+  "http://www.laborgreiner.at/"
+ ],
+ "node/3528913655": [
+  "http://www.cytolab.de",
+  "https://www.cytolab.de/leistungen",
+  "https://www.cytolab.de/leistungen/dysplasie-sprechstunde",
+  "https://www.cytolab.de/leistungen/hpv-diagnostik"
+ ],
+ "node/3685647692": [
+  "https://www.mdzi.de/content/zahnersatz/region-westsachsen/-dental-labor-bernd-uhlemann-kg-r.html"
+ ],
+ "node/3687024351": [
+  "http://www.labor-hamwi.at/",
+  "https://www.labor-hamwi.at/leistungen-fuer-patientinnen/faq/",
+  "https://www.labor-hamwi.at/leistungen-fuer-patientinnen/private-leistungspakete/",
+  "https://www.labor-hamwi.at/leistungen-fuer-patientinnen/"
+ ],
+ "node/3688387135": [
+  "https://www.zytologielabor-hamburg.de",
+  "https://www.zytologielabor-hamburg.de/das-labor-de-103.html",
+  "https://www.zytologielabor-hamburg.de/leistungen-de-52.html"
+ ],
+ "node/3728193105": [
+  "http://www.radlabor.de/",
+  "https://www.radlabor.de/blog/eroeffnung-radlabor-hamburg",
+  "https://www.radlabor.de/blog/leistungsdiagnostik-stufentest-laktatanalyse",
+  "https://www.radlabor.de/blog/leistungsmesser-watt-is-sinnvoll"
+ ],
+ "node/3789341257": [
+  "https://www.synlab.at/",
+  "https://www.synlab.at/leistungen/patienten/faq-fuer-patienten/",
+  "https://www.synlab.at/leistungen/patienten/patienteninformationen/",
+  "https://www.synlab.at/leistungen/patienten/kosten/"
+ ],
+ "node/3893867580": [
+  "https://diagnosezentrum-sbg.at/",
+  "https://diagnosezentrum-sbg.at/dokumentation/module/faq.html",
+  "https://diagnosezentrum-sbg.at/leistungen.html",
+  "https://diagnosezentrum-sbg.at/leistungen/computertomographie-ct.html"
+ ],
+ "node/3983299498": [
+  "http://zahnkunst-goettingen.de/"
+ ],
+ "node/3983733178": [
+  "https://geninstitut.at/",
+  "https://geninstitut.at/leistung/allergieanalyse-alex-allergy-explorer/",
+  "https://geninstitut.at/leistung/candida/",
+  "https://geninstitut.at/leistung/dermatophyten/"
+ ],
+ "node/4029717888": [
+  "http://www.roentgenpraxis-berlin.de"
+ ],
+ "node/4061554097": [
+  "https://www.mvz-labor-lb.de",
+  "https://www.mvz-labor-lb.de/fuer-praxisteams/informationen-fuer-ihre-patienten/gut-informiert/",
+  "https://www.mvz-labor-lb.de/leistungsverzeichnis/bearbeitungszeig-der-laboranalysen/",
+  "https://www.mvz-labor-lb.de/fuer-praxisteams/informationen-fuer-ihre-patienten/"
+ ],
+ "node/4214462249": [
+  "http://www.pvs-dental.de/",
+  "https://pvs-dental.de/patienten/faq/",
+  "https://pvs-dental.de/patienten/",
+  "https://pvs-dental.de/patienten/kontakt/"
+ ],
+ "node/4280110098": [
+  "http://www.concept-dental.de/"
+ ],
+ "node/4335200901": [
+  "https://www.synlab.com/",
+  "https://www.synlab.com/value-of-diagnostics/patients-individuals",
+  "https://www.synlab.com/world-patient-safety-day"
+ ],
+ "node/4343419581": [
+  "https://www.labormedicus.de/"
+ ],
+ "node/4351548466": [
+  "http://cdt-rosdorf.de/"
+ ],
+ "node/4450685521": [
+  "https://www.synlab.de/lab/leinfelden"
+ ],
+ "node/4453529264": [
+  "http://www.dental-technik-hartwich.de/",
+  "https://www.dental-technik-hartwich.de/informationspflichten/",
+  "https://www.dental-technik-hartwich.de/leistungen/",
+  "https://www.dental-technik-hartwich.de/leistungen/besonderheiten/"
+ ],
+ "node/4692268216": [
+  "https://ihrlabor.at/1090-wien/"
+ ],
+ "node/4726133813": [
+  "https://www.labors.at/",
+  "https://www.labors.at/patienten/downloads-informationen-fur-patientinnen-und-patienten/",
+  "https://www.labors.at/patienten/befundabfrage-fuer-patientinnen-und-patienten/",
+  "https://www.labors.at/patienten/ihre-e-laborcard/"
+ ],
+ "node/4759610654": [
+  "https://www.kgu.de/einrichtungen/kliniken/zentrum-der-radiologie/neuroradiologie/patientenservice"
+ ],
+ "node/4956692354": [
+  "http://1150.ihrlabor.at/"
+ ],
+ "node/4957016732": [
+  "https://www.synlab.at",
+  "https://www.synlab.at/leistungen/patienten/faq-fuer-patienten/",
+  "https://www.synlab.at/leistungen/patienten/patienteninformationen/",
+  "https://www.synlab.at/leistungen/patienten/kosten/"
+ ],
+ "node/4975270682": [
+  "http://www.roentgen-baden.at"
+ ],
+ "node/5163809189": [
+  "http://www.dentaltechnik-goettingen.de/",
+  "https://www.dentaltechnik-goettingen.de/labor/",
+  "https://www.dentaltechnik-goettingen.de/leistungen/",
+  "https://www.dentaltechnik-goettingen.de/leistungen/digitale-techniken/"
+ ],
+ "node/5171260881": [
+  "http://www.dental-team-goettingen.de/"
+ ],
+ "node/5191729394": [
+  "https://dieteststation.de/"
+ ],
+ "node/5268686504": [
+  "https://1010.ihrlabor.at/"
+ ],
+ "node/5301307927": [
+  "https://www.amedes-einbeck.de/ueber-uns/anfahrt.html"
+ ],
+ "node/5302068742": [
+  "https://www.ooe-tgd.at/index.htm"
+ ],
+ "node/5387476060": [
+  "https://labor-baden.at",
+  "https://www.labor-baden.at/patienten/"
+ ],
+ "node/5682453499": [
+  "https://www.strohmenger-zahntechnik.de",
+  "https://www.strohmenger-zahntechnik.de/leistung"
+ ],
+ "node/5708111850": [
+  "https://www.nordlab.de"
+ ],
+ "node/5787845211": [
+  "https://www.labor-duesseldorf.de/",
+  "https://www.labor-duesseldorf.de/fuer-patienten/patienteninformationen/",
+  "https://www.labor-duesseldorf.de/fuer-aerzte/leistungsverzeichnis/",
+  "https://www.labor-duesseldorf.de/fuer-patienten/individuelle-gesundheitsleistungen/"
+ ],
+ "node/5787856727": [
+  "https://www.labor-duesseldorf.de/",
+  "https://www.labor-duesseldorf.de/fuer-patienten/patienteninformationen/",
+  "https://www.labor-duesseldorf.de/fuer-aerzte/leistungsverzeichnis/",
+  "https://www.labor-duesseldorf.de/fuer-patienten/individuelle-gesundheitsleistungen/"
+ ],
+ "node/5874409308": [
+  "http://www.diederichdentaltechnik.com/"
+ ],
+ "node/5978146161": [
+  "https://www.bioanalytica.ch/"
+ ],
+ "node/6025138235": [
+  "https://www.aca-cell.com/",
+  "https://www.aca-cell.com/collaboration/",
+  "https://www.aca-cell.com/de/info/"
+ ],
+ "node/6201230841": [
+  "https://www.europlasma.at/at/standorte/retz/"
+ ],
+ "node/6227787187": [
+  "https://www.zahntechnik-hinzer.de/"
+ ],
+ "node/6305760909": [
+  "https://www.labor-stein.de/",
+  "https://www.labor-stein.de/fuer-praxisteams/informationen-fuer-ihre-patienten/gut-informiert/",
+  "https://www.labor-stein.de/fuer-praxisteams/informationen-fuer-ihre-patienten/",
+  "https://www.labor-stein.de/fuer-praxisteams/informationen-fuer-ihre-patienten/einfach-gemacht/"
+ ],
+ "node/6326942498": [
+  "https://www.labor-ostsachsen.de/"
+ ],
+ "node/6468708057": [
+  "https://kuratorium-tb.de",
+  "https://kuratorium-tb.de/einweihung-des-renovierten-labors-in-santa-cruz/",
+  "https://kuratorium-tb.de/erweiterung-des-laborgebaeudes-in-nepal/",
+  "https://kuratorium-tb.de/portfolio/basic-horizontal-info-three/"
+ ],
+ "node/6487497667": [
+  "https://www.volksdorfer-dentallabor.de/",
+  "https://www.volksdorfer-dentallabor.de/labor/einleitung/labor_03_leistungen/",
+  "https://www.volksdorfer-dentallabor.de/karriere/stellenangebote/karriere_02_stellenangebote/",
+  "https://www.volksdorfer-dentallabor.de/labor/einleitung/labor_02_qualitaet/"
+ ],
+ "node/6736374796": [
+  "http://www.k-m-dental.de/"
+ ],
+ "node/6938450900": [
+  "https://www.ukbonn.de/ikckp/",
+  "https://www.ukbonn.de/ikckp/zentrallabor/leistungsverzeichnis/",
+  "https://www.ukbonn.de/ikckp/zentrallabor/laboranforderungen/",
+  "https://www.ukbonn.de/ikckp/zentrallabor/stellenangebote/"
+ ],
+ "node/6940146682": [
+  "https://www.msh-mbh.de"
+ ],
+ "node/6940146684": [
+  "https://www.diagnosticum.eu",
+  "https://www.diagnosticum.eu/labormedizin-ueberblick/leistungsverzeichnis/",
+  "https://www.diagnosticum.eu/download-category/laborinformation/",
+  "https://www.diagnosticum.eu/download-category/patienteninformationen/"
+ ],
+ "node/7047451466": [
+  "https://www.zahntechnik-reicherzer.de/"
+ ],
+ "node/7070440094": [
+  "https://www.cbtmed.de/",
+  "https://www.cbtmed.de/patienten/blutentnahme/",
+  "https://www.cbtmed.de/patienten/gerinnungssprechstunde/vertiefende-infos/",
+  "https://www.cbtmed.de/patienten/patientenfragebogen/"
+ ],
+ "node/7110660960": [
+  "https://www.dentaltechnik-beckmann.de/",
+  "https://www.dentaltechnik-beckmann.de/2021/01/28/auf-dem-weg-zum-papierlosen-labor/",
+  "https://www.dentaltechnik-beckmann.de/2021/01/28/laboruebernahme-und-team-zuwachs/",
+  "https://www.dentaltechnik-beckmann.de/fuer-patienten/"
+ ],
+ "node/7187588422": [
+  "https://evkb.de/neuropathologie"
+ ],
+ "node/7195032711": [
+  "https://www.diaserve.de/"
+ ],
+ "node/7207044605": [
+  "https://ladr.de",
+  "https://www.ladr.de/fuer-patientinnen/fachinformationen/patienteninformationen-fremdsprachen/patienteninformation-arabisch",
+  "https://www.ladr.de/fuer-patientinnen/fachinformationen/patienteninformationen-fremdsprachen/patienteninformation-englisch",
+  "https://www.ladr.de/fuer-patientinnen/fachinformationen/patienteninformationen-fremdsprachen/patienteninformation-russisch"
+ ],
+ "node/7342592633": [
+  "http://www.laborvolkmann.de",
+  "https://laborvolkmann.de/fuer-praxisteams/informationen-fuer-ihre-patienten/gut-informiert/",
+  "https://laborvolkmann.de/fuer-praxisteams/informationen-fuer-ihre-patienten/",
+  "https://laborvolkmann.de/fuer-praxisteams/informationen-fuer-ihre-patienten/einfach-gemacht/"
+ ],
+ "node/7352253124": [
+  "https://www.synlab.at/4652.html"
+ ],
+ "node/7470936146": [
+  "https://www.schrader-institute.de/",
+  "https://schrader-institute.de/links/dienstleistungs-informationspflichten-verordnung/",
+  "https://schrader-institute.de/job/jobs-in-holzminden/fachinformatikerin-m-w-d/",
+  "https://schrader-institute.de/job/jobs-in-holzminden/labor-studienmanagerin-m-w-d/"
+ ],
+ "node/7475252706": [
+  "https://vetlabor.info/"
+ ],
+ "node/7537392191": [
+  "https://www.klinikum-karlsruhe.de/einrichtungen/spezielle-medizinische-einrichtungen/medizinisches-versorgungszentrum-mvz-am-staedtischen-klinikum-karlsruhe/mikrobiologie#c6121"
+ ],
+ "node/7701225385": [
+  "http://www.dentallabor-molitor.de"
+ ],
+ "node/7733462132": [
+  "https://labordiagnostik.tirol/",
+  "https://labordiagnostik.tirol/patienten/informationen-glukosetoleranztest/",
+  "https://labordiagnostik.tirol/author/labordiagnostik-tirol/",
+  "https://labordiagnostik.tirol/category/blutabnahme-prae-analytik/"
+ ],
+ "node/7733462133": [
+  "https://www.mb-lab.com/"
+ ],
+ "node/7744310202": [
+  "https://www.ihp-labor.de/",
+  "https://www.ihp-labor.de/fachinformationen/patienteninformationen/blutentnahme",
+  "https://www.ihp-labor.de/fachinformationen/patienteninformationen/gewinnung-von-speichel",
+  "https://www.ihp-labor.de/fachinformationen/patienteninformationen/sammelurin"
+ ],
+ "node/7807245337": [
+  "https://ihrlabor.at"
+ ],
+ "node/7868496656": [
+  "https://www.senckenberg-humangenetik.de"
+ ],
+ "node/7869195840": [
+  "https://terra-pi.de",
+  "https://terra-pi.de/leistungen/"
+ ],
+ "node/7965755123": [
+  "https://www.ksa.ch",
+  "https://www.ksa.ch/de/gruppe/angebot/informationen-fuer-patientinnen-und-patienten-2453",
+  "https://www.ksa.ch/de/gruppe/angebot/laboranalysenverzeichnis-3547",
+  "https://www.ksa.ch/de/gruppe/angebot/3d-labor-2809"
+ ],
+ "node/7982126252": [
+  "https://www.synlab.de/lab/bonn"
+ ],
+ "node/8223998259": [
+  "https://www.imd-greifswald.de/"
+ ],
+ "node/8238083087": [
+  "https://www.medgen.uzh.ch/labor"
+ ],
+ "node/8256783155": [
+  "https://www.synlab.ch"
+ ],
+ "node/8283712164": [
+  "https://www.questmed.de",
+  "https://www.questmed.de/labor/dental.html",
+  "https://www.questmed.de/labor/ellenbogen.html",
+  "https://www.questmed.de/labor/finger.html"
+ ],
+ "node/8283779069": [
+  "https://www.questmed.de",
+  "https://www.questmed.de/labor/dental.html",
+  "https://www.questmed.de/labor/ellenbogen.html",
+  "https://www.questmed.de/labor/finger.html"
+ ],
+ "node/8292558254": [
+  "https://www.mlhb.de/",
+  "https://www.mlhb.de/service/laborinformationen/labor-fuer-labore/",
+  "https://www.mlhb.de/fuer-patienten/patienten-informationen/",
+  "https://www.mlhb.de/service/laborinformationen/blutuntersuchung-in-der-tuberkulosediagnostik/"
+ ],
+ "node/8307888661": [
+  "https://www.plasmazentrum.at/wels/"
+ ],
+ "node/8402302217": [
+  "https://www.medics.ch"
+ ],
+ "node/8442678396": [
+  "https://www.in-dent.de/",
+  "https://in-dent.de/leistungen/",
+  "https://in-dent.de/patienten/",
+  "https://in-dent.de/patienten_1/"
+ ],
+ "node/8450565025": [
+  "https://www.dentallabor-bach.de/",
+  "https://dentallabor-bach.de/labor",
+  "https://dentallabor-bach.de/leistungen",
+  "https://dentallabor-bach.de/patienten"
+ ],
+ "node/8490103628": [
+  "https://www.schenk-ansorge.de/labor",
+  "http://www.schenk-ansorge.de/labor/content/219/ergaenzung-zur-laborinformation-gfr-berechnung-und-patientenmanagement",
+  "http://www.schenk-ansorge.de/labor/content/113/laborinfo-fuer-ophthalmologen",
+  "http://www.schenk-ansorge.de/labor/content/5/informationen-fuer-patienten"
+ ],
+ "node/8526251642": [
+  "https://www.bbl-lab.ch",
+  "https://www.bbl-lab.ch/bbl-lab/Labor/Labor.html",
+  "https://www.bbl-lab.ch/bbl-lab/Unternehmen/Basler-Baulabor-AG.html"
+ ],
+ "node/8566805575": [
+  "https://testedichschnell.de/drk-niederrhein/"
+ ],
+ "node/8707051946": [
+  "https://www.labdia.at/",
+  "https://www.labdia.at/diagnostik/andere-erkrankungen-des-blutbildenden-systems/",
+  "https://www.labdia.at/uber-uns/das-labor/"
+ ],
+ "node/8710732650": [
+  "https://denttwo.com"
+ ],
+ "node/8715565500": [
+  "https://www.viollier.ch/viollier-biel-bienne-sa-gartenstrasse-9-2502-biel-bienne"
+ ],
+ "node/8718387181": [
+  "https://schnelltest-hannover.de/"
+ ],
+ "node/8720695602": [
+  "https://www.synlab.de/lab/karlsruhe"
+ ],
+ "node/8812181793": [
+  "https://medlab-bochum.de/",
+  "https://medlab-bochum.de/aerzteinfo/fachinformationen/laborinformationen/",
+  "https://medlab-bochum.de/aerzteinfo/fachinformationen/laborinformationen/5-hydroxyindolessigsaeure-5-hies-im-urin/",
+  "https://medlab-bochum.de/aerzteinfo/fachinformationen/laborinformationen/alpha-1-fetoprotein-afp/"
+ ],
+ "node/8815686910": [
+  "https://www.Wuppertal-Testet.de"
+ ],
+ "node/8819633351": [
+  "https://www.blutspendezurich.ch/kontakt/"
+ ],
+ "node/8829886566": [
+  "https://www.dentallabor-seitner.de/",
+  "http://www.dentallabor-seitner.de/Labor.html",
+  "http://www.dentallabor-seitner.de/Stellenangebote.html",
+  "http://www.dentallabor-seitner.de/leistungen.html"
+ ],
+ "node/8887360755": [
+  "https://www.synlab.at/",
+  "https://www.synlab.at/leistungen/patienten/faq-fuer-patienten/",
+  "https://www.synlab.at/leistungen/patienten/patienteninformationen/",
+  "https://www.synlab.at/leistungen/patienten/kosten/"
+ ],
+ "node/8911188314": [
+  "https://laboklin.com/ch/nc/ueber-uns/"
+ ],
+ "node/8938815024": [
+  "https://www.perne.at/",
+  "https://perne.at/index.php/ufaq/warum-soll-ich-nach-der-blutabnahme-noch-10-minuten-im-labor-bleiben/",
+  "https://perne.at/index.php/ufaq/wie-lange-betraegt-die-wartezeit-fuer-die-blutabnahme-im-labor/",
+  "https://perne.at/index.php/ufaq-category/blutabnahme/"
+ ],
+ "node/8954721503": [
+  "https://ladr.de/fachlabore/baden-baden/"
+ ],
+ "node/8972433486": [
+  "https://www.zahnlabor-haeussler.de/"
+ ],
+ "node/8987593636": [
+  "https://www.centrejeanviolette.ch/"
+ ],
+ "node/9039629345": [
+  "https://www.am-labor.de/de/"
+ ],
+ "node/9138895876": [
+  "https://www.kylt.eu/"
+ ],
+ "node/9241832000": [
+  "https://www.medizin.uni-halle.de/einrichtungen/leitung-und-verwaltung/zentrale-dienste/zd-8-einrichtung-fuer-transfusionsmedizin/hla-labor"
+ ],
+ "node/9268046522": [
+  "https://www.daslabor.eu/",
+  "https://daslabor.eu/author/daslabor/",
+  "https://daslabor.eu/informationen/"
+ ],
+ "node/9279889053": [
+  "https://www.uniklinikum-leipzig.de/einrichtungen/rechtsmedizin/standorte-und-mitarbeiter"
+ ],
+ "node/9288390830": [
+  "https://dentallabor-krasselt.de/",
+  "https://dentallabor-krasselt.de/patienteninfos"
+ ],
+ "node/9288390831": [
+  "https://dentallabor-lexmann.de/filialen/partner/DentallaborSmileConcept.html"
+ ],
+ "node/9306242793": [
+  "https://www.synlab.at/standorte/labor-margareten.html"
+ ],
+ "node/9327689829": [
+  "https://www.sinsoma.com/",
+  "https://sinsoma.com/faq/faq-bettwanzen-dna-test-pcr-test/",
+  "https://sinsoma.com/faq/faq-biodiversitaet/",
+  "https://sinsoma.com/faq/faq-honig-dna-analyse/"
+ ],
+ "node/9353003222": [
+  "https://www.ladr.de",
+  "https://www.ladr.de/fuer-patientinnen/fachinformationen/patienteninformationen-fremdsprachen/patienteninformation-arabisch",
+  "https://www.ladr.de/fuer-patientinnen/fachinformationen/patienteninformationen-fremdsprachen/patienteninformation-englisch",
+  "https://www.ladr.de/fuer-patientinnen/fachinformationen/patienteninformationen-fremdsprachen/patienteninformation-russisch"
+ ],
+ "node/9427743334": [
+  "https://www.meilenbrock.net"
+ ],
+ "node/9470356717": [
+  "https://www.med-sgs.de/"
+ ],
+ "node/9481998216": [
+  "https://www.loehr-dental.de/",
+  "https://loehr-dental.de/index.php/2026/01/15/zahnimplantate-patientenratgeber-2026/",
+  "https://loehr-dental.de/index.php/2026/03/12/zahnersatz-kosten-2026/",
+  "https://loehr-dental.de/index.php/category/patienten-service/"
+ ],
+ "node/9624103116": [
+  "https://ueg-gmbh.de/",
+  "https://ueg-gmbh.de/ausbildung-zum-chemielaboranten-m-w-x",
+  "https://ueg-gmbh.de/labormitarbeiter-w-m-d",
+  "https://ueg-gmbh.de/leistungen"
+ ],
+ "node/9627926765": [
+  "https://www.dianalabs.ch"
+ ],
+ "node/9662251402": [
+  "https://www.molecularpartners.com/",
+  "https://www.molecularpartners.com/molecular-partners-announces-first-patient-dosed-in-a-phase-2-clinical-trial-of-ensovibep-in-covid-19-patients/",
+  "https://www.molecularpartners.com/allergan-and-molecular-partners-announce-acceptance-of-u-s-fda-biologics-license-application-and-validation-of-ema-marketing-authorisation-for-abicipar-pegol-in-patients-with-neovascular-wet-age-re/",
+  "https://www.molecularpartners.com/allergan-and-molecular-partners-announce-two-positive-phase-3-clinical-trials-for-abicipar-pegol-8-and-12-week-regimens-for-the-treatment-in-patients-with-neovascular-age-related-macular-degeneration/"
+ ],
+ "node/9670264686": [
+  "https://www.buekerdental.com/",
+  "http://buekerdental.com/patienten/implantate.html",
+  "http://buekerdental.com/patienten/index.html",
+  "http://buekerdental.com/patienten/vollkeramik.html"
+ ],
+ "node/9679832161": [
+  "https://www.labor-heidrich.de/",
+  "https://www.labor-heidrich.de/fuer-patienten/blutabnahme-direkt-im-labor/",
+  "https://www.labor-heidrich.de/fuer-patienten/faq/",
+  "https://www.labor-heidrich.de/fuer-patienten/ihr-labortermin/"
+ ],
+ "node/9687606134": [
+  "https://ages.at",
+  "https://www.ages.at/ages/referenzzentralen-labors/europaeisches-referenzlaboratorium-fuer-pflanzengesundheit-insekten-und-milben",
+  "https://www.ages.at/ages/referenzzentralen-labors/ista-mitgliedslabor-fuer-saatgut-atdl03",
+  "https://www.ages.at/ages/referenzzentralen-labors/nationale-referenzlaboratorien-fuer-rueckstaende-von-tierarzneimitteln-und-hormonen-in-lebensmitteln-tierischen-ursprungs"
+ ],
+ "node/9699896736": [
+  "http://www.zahnfriedrich.de"
+ ],
+ "node/9702392763": [
+  "https://www.messtec.ch/",
+  "http://www.messtec.ch/dienstleistungen/3d-laserscan.html",
+  "http://www.messtec.ch/dienstleistungen/3d-scan.html",
+  "http://www.messtec.ch/dienstleistungen/computertomografie-motorengehaeuse.html"
+ ],
+ "node/9751704467": [
+  "https://synlab.at",
+  "https://www.synlab.at/leistungen/patienten/faq-fuer-patienten/",
+  "https://www.synlab.at/leistungen/patienten/patienteninformationen/",
+  "https://www.synlab.at/leistungen/patienten/kosten/"
+ ],
+ "node/9768228881": [
+  "https://peter-zahntechnik.de/",
+  "https://peter-zahntechnik.de/leistungen/"
+ ],
+ "node/9798707882": [
+  "https://www.anicura.de/tierarztliches-labor-freiburg/"
+ ],
+ "node/9802923317": [
+  "https://www.trinicum.com/diagnostics"
+ ],
+ "node/9832286575": [
+  "https://www.ladr.de/ein-starker-verbund/labor-vor-ort/facharztlabore/leer",
+  "https://www.ladr.de/ein-starker-verbund/labor-vor-ort/facharztlabore/leer/ihr-team-vor-ort",
+  "https://www.ladr.de/ein-starker-verbund/labor-vor-ort/facharztlabore/leer/impressum",
+  "https://www.ladr.de/ein-starker-verbund/labor-vor-ort/facharztlabore/leer/qualitaet"
+ ],
+ "node/9892555366": [
+  "https://www.medizin-zentrum-dortmund.de/",
+  "https://www.medizin-zentrum-dortmund.de/de/endokrinologie-diabetologie-rheumatologie/aerzteinformation/laboranalytik/",
+  "https://www.medizin-zentrum-dortmund.de/de/endokrinologie-diabetologie-rheumatologie/patienteninformationen/",
+  "https://www.medizin-zentrum-dortmund.de/de/endokrinologie-diabetologie-rheumatologie/patienteninformationen/lokale-selbsthilfegruppen/"
+ ],
+ "node/9894385396": [
+  "https://www.midental.ch/"
+ ],
+ "node/9916894508": [
+  "https://www.uni-marburg.de/de/fb20/bereiche/ziei/zentrallabor"
+ ],
+ "node/9923766078": [
+  "https://institut-kuhlmann.de/"
+ ],
+ "node/10024928684": [
+  "https://www.denttech-online.de/de/"
+ ],
+ "node/10030012032": [
+  "https://www.soedermed.de"
+ ],
+ "node/10157518306": [
+  "https://www.am-labor.de",
+  "https://www.am-labor.de/karriere/einzellstelle-de/chemielaborant-bachelor-of-science-b-sc-oder-cta-m-w-d-als-labormitarbeiter-im-bereich-pharmazeutische-analytik/",
+  "https://www.am-labor.de/karriere/einzellstelle-de/chemielaborant-cta-oder-bachelor-im-bereich-der-pharmazeutischen-analytik-de/",
+  "https://www.am-labor.de/karriere/einzellstelle-de/laborwissenschaftler-de/"
+ ],
+ "node/10202489414": [
+  "https://www.suisselab.ch/",
+  "https://www.suisselab.ch/dienstleistungen-2/dienstleistungsanalytik/",
+  "https://www.suisselab.ch/dienstleistungen-2/milchleistungspruefung-mlp/",
+  "https://www.suisselab.ch/dienstleistungen-2/"
+ ],
+ "node/10236073453": [
+  "https://www.dental-labor-schwinkowski.de/",
+  "https://www.dental-labor-schwinkowski.de/info-film",
+  "https://www.dental-labor-schwinkowski.de/information",
+  "https://www.dental-labor-schwinkowski.de/informationen-zum-thema-silensor"
+ ],
+ "node/10284161290": [
+  "https://www.labor-leipzig.de",
+  "https://www.labor-leipzig.de/fuer-praxisteams/patienteninformationen/gut-informiert/",
+  "https://www.labor-leipzig.de/aktuelles/detail/getarticle/News/detail/https/wwwlabor-leipzigde/fuer-aerzte/alle-informationen/herz-kreislaufgesundheit/",
+  "https://www.labor-leipzig.de/fuer-aerzte/alle-informationen/limbach-patienten-app/"
+ ],
+ "node/10561951805": [
+  "https://www.tentamus.de/labore/tentamus-pharma-med-deutschland-oldenburg",
+  "https://www.tentamus.de/labore/tentamus-pharma-med-deutschland-oldenburg/"
+ ],
+ "node/10575522282": [
+  "https://dl-dental-2000.de/"
+ ],
+ "node/10634215790": [
+  "http://www.cyto-bonn.de/"
+ ],
+ "node/10678496295": [
+  "https://www.synlab.de/lab/dachau"
+ ],
+ "node/10738728019": [
+  "https://www.synlab.de/lab/hessen"
+ ],
+ "node/10742920569": [
+  "https://www.prenc-dental.de/"
+ ],
+ "node/10748140603": [
+  "https://www.technolab.de/"
+ ],
+ "node/10844391160": [
+  "https://www.my-lab.at/",
+  "https://www.my-lab.at/parameter/blutbild-differentialblutbild/",
+  "https://www.my-lab.at/faq/",
+  "https://www.my-lab.at/fuer-patientinnen/"
+ ],
+ "node/10905684958": [
+  "https://www.oslab.de/"
+ ],
+ "node/10905684959": [
+  "https://gemeinschaftslabor-os.de/",
+  "https://gemeinschaftslabor-os.de/stellenangebote/"
+ ],
+ "node/10905684960": [
+  "https://www.pathopraxis-os.de/",
+  "https://www.pathopraxis-os.de/leistungsspektrum/"
+ ],
+ "node/11002635651": [
+  "https://www.labor-ls.de"
+ ],
+ "node/11071786824": [
+  "https://www.labors.at/standorte/"
+ ],
+ "node/11338891516": [
+  "http://www.cronos-dental.de"
+ ],
+ "node/11360043857": [
+  "https://diagyn.at/",
+  "https://diagyn.at/dienstleistung/kassenleistung/",
+  "https://diagyn.at/dienstleistung/knochendichtemessung/",
+  "https://diagyn.at/dienstleistung/osteoporose/"
+ ],
+ "node/11407026350": [
+  "https://www.myzahntechnik.ch/"
+ ],
+ "node/11412183987": [
+  "https://www.europarclabor.com/"
+ ],
+ "node/11418287151": [
+  "https://www.hanseatic-dental.de"
+ ],
+ "node/11499817269": [
+  "https://labors.at",
+  "https://www.labors.at/patienten/downloads-informationen-fur-patientinnen-und-patienten/",
+  "https://www.labors.at/patienten/befundabfrage-fuer-patientinnen-und-patienten/",
+  "https://www.labors.at/patienten/ihre-e-laborcard/"
+ ],
+ "node/11522524478": [
+  "https://studiochp.ch/perizie-amianto-materiali-pericolosi-ticino/"
+ ],
+ "node/11524422887": [
+  "https://www.leon-nanodrugs.com"
+ ],
+ "node/11622951960": [
+  "https://www.unilabs.ch",
+  "https://unilabs.ch/de/patienten/praktische-infos/probeentnahme-patienten",
+  "https://unilabs.ch/de/patienten/patient",
+  "https://unilabs.ch/de/patienten/patient/biocheck-up"
+ ],
+ "node/11652901198": [
+  "https://www.labor-becker.de/",
+  "https://labor-becker.de/Fastlane/Leistungsverzeichnis",
+  "https://labor-becker.de/aktuelles-publikationen/aktuelles-rund-um-die-labordiagnostik/informationen-infektionswelle",
+  "https://labor-becker.de/leistungsverzeichnis"
+ ],
+ "node/11653171265": [
+  "https://www.md-san.de",
+  "https://www.md-san.de/leistungserbringer/krankenhaus/leistungsgruppen-strukturpruefungen/leistungsgruppenpruefungen",
+  "https://www.md-san.de/leistungserbringer/krankenhaus/leistungsgruppen-strukturpruefungen",
+  "https://www.md-san.de/karriere/einstiegsmoeglichkeiten/aerztinnen-und-aerzte/stellenangebot-fachaerzte-als-gutachter-m/w/d-1-1-1"
+ ],
+ "node/11736311786": [
+  "https://www.malig-dental.de/",
+  "https://malig-dental.de/leistungen/"
+ ],
+ "node/11765189908": [
+  "https://www.seyfert-blutforschung.de/"
+ ],
+ "node/11774481429": [
+  "https://www.apollonia-dentallabor.de/"
+ ],
+ "node/11780514158": [
+  "https://z-point.ch/"
+ ],
+ "node/11862209343": [
+  "http://dentallabor-georgiev.de/",
+  "http://dentallabor-georgiev.de/leistungen/",
+  "http://dentallabor-georgiev.de/patienten/"
+ ],
+ "node/11910762082": [
+  "https://www.praenatalmedizin-bonn.de/"
+ ],
+ "node/11920512146": [
+  "https://www.kielab.de"
+ ],
+ "node/11939148160": [
+  "https://www.nephropathologie.uk-erlangen.de/"
+ ],
+ "node/11944323712": [
+  "https://www.synlab.de/lab/trier"
+ ],
+ "node/12109697733": [
+  "https://medica.ch/",
+  "https://medica.ch/aktuelles/wichtige-kundeninformation-neues-elektronisches-leistungsverzeichnis-labguide/",
+  "https://medica.ch/dienstleistungen/labormedizin/auftragsformulare-labormedizin/",
+  "https://medica.ch/dienstleistungen/labormedizin/klinische-chemie/automatenlabor/"
+ ],
+ "node/12117378625": [
+  "https://dl-herbel.de/"
+ ],
+ "node/12123044054": [
+  "https://www.dentaletechnologiealexanderfink-münchen.de/"
+ ],
+ "node/12123776388": [
+  "https://www.labor-enders.de/",
+  "https://www.labor-enders.de/category/patienteninformation/",
+  "https://www.labor-enders.de/category/patienteninformation/blutgruppen/",
+  "https://www.labor-enders.de/category/patienteninformation/infektionsvorbeugung/"
+ ],
+ "node/12154333722": [
+  "http://paconsult-synapse.de/"
+ ],
+ "node/12166466136": [
+  "https://www.infektiologie.tirol/",
+  "https://infektiologie.tirol/human-granulocytic-anaplasmosis-in-austria-epidemiological-clinical-and-laboratory-findings-in-five-consecutive-patients-from-tyrol-austria/",
+  "https://infektiologie.tirol/adjunctive-homeopathic-treatment-of-hospitalized-covid-19-patients-covihom-a-retrospective-case-series/",
+  "https://infektiologie.tirol/anerkennung-staatspreis-familie-beruf-2022/"
+ ],
+ "node/12178204974": [
+  "http://www.dentalcare-zahntechnik.de/"
+ ],
+ "node/12213726931": [
+  "https://pathologie-viersen.de"
+ ],
+ "node/12252032288": [
+  "https://www.pathologie-ludwigshafen.de/",
+  "https://www.pathologie-ludwigshafen.de/leistungen/"
+ ],
+ "node/12252853938": [
+  "https://www.labor-muehling.de/"
+ ],
+ "node/12254563469": [
+  "https://www.cslplasma.de"
+ ],
+ "node/12259238335": [
+  "https://www.synlab.de/lab/neustadt"
+ ],
+ "node/12292365876": [
+  "https://www.schenk-ansorge.de/",
+  "http://www.schenk-ansorge.de/labor/content/219/ergaenzung-zur-laborinformation-gfr-berechnung-und-patientenmanagement",
+  "http://www.schenk-ansorge.de/labor/content/113/laborinfo-fuer-ophthalmologen",
+  "http://www.schenk-ansorge.de/labor/content/5/informationen-fuer-patienten"
+ ],
+ "node/12311369101": [
+  "https://dentallabor-schmidt.de/",
+  "https://dentallabor-schmidt.de/leistungen/serviceleistungen",
+  "https://dentallabor-schmidt.de/leistungen/herstellungsweisen",
+  "https://dentallabor-schmidt.de/leistungen/produkte"
+ ],
+ "node/12330510829": [
+  "https://www.gibisch.de/"
+ ],
+ "node/12348944941": [
+  "https://zahndesign-lange.de"
+ ],
+ "node/12366035899": [
+  "https://www.lab8.ch/"
+ ],
+ "node/12374391165": [
+  "https://lg1.ch/",
+  "https://lg1.ch/blog/downloads/patienteninformation-ekg/",
+  "https://lg1.ch/blog/2024/07/09/freies-testosteron-laborbestimmung-neu-durch-berechnung-statt-messung/",
+  "https://lg1.ch/blog/downloads-category/externe-partnerlabore/"
+ ],
+ "node/12381767046": [
+  "https://quasaar.de/",
+  "https://www.quasaar.de/apv-gmp-basistraining-fuer-das-labor-10-11-2026/",
+  "https://www.quasaar.de/tag/labor/"
+ ],
+ "node/12422111079": [
+  "https://loewensteinmedical.com/de-de/schlaf-atem-zentren/"
+ ],
+ "node/12427083210": [
+  "http://www.kalibrierlaborkrueger.de/"
+ ],
+ "node/12548969024": [
+  "https://stroh-zahntechnik.de/"
+ ],
+ "node/12677321368": [
+  "https://www.tm-dentaltechnik.de/",
+  "https://www.tm-dentaltechnik.de/leistungen/",
+  "https://www.tm-dentaltechnik.de/leistungen/3d-implantat-diagnostik-bohrschablone/",
+  "https://www.tm-dentaltechnik.de/leistungen/schlaftherapie-schnarcheschienen/"
+ ],
+ "node/12697239196": [
+  "https://www.labor-suhl.de",
+  "https://www.labor-suhl.de/fuer-praxisteams/informationen-fuer-ihre-patienten/gut-informiert/",
+  "https://www.labor-suhl.de/fuer-praxisteams/informationen-fuer-ihre-patienten/",
+  "https://www.labor-suhl.de/fuer-praxisteams/informationen-fuer-ihre-patienten/einfach-gemacht/"
+ ],
+ "node/12869373505": [
+  "https://www.mln.de",
+  "https://www.mln.de/unser-labor/fachinformationen/downloads-aktuelle-labordiagnostik/",
+  "https://www.mln.de/fuer-patienten/befundportal-ihr-online-laborbefund/",
+  "https://www.mln.de/fuer-patienten/direktlabor/"
+ ],
+ "node/12903339832": [
+  "http://www.dental-sanktgotthard.de/"
+ ],
+ "node/13015691082": [
+  "https://endlich-gut-lachen.de/",
+  "https://endlich-gut-lachen.de/labor/"
+ ],
+ "node/13020763161": [
+  "https://www.maintrac.de/",
+  "https://maintrac.de/de/faq",
+  "https://maintrac.de/de/service/informationsmaterial"
+ ],
+ "node/13050772552": [
+  "https://cuxdental.jimdosite.com/"
+ ],
+ "node/13057806264": [
+  "https://labomgd.ch/",
+  "https://labomgd.ch/espace-patients/",
+  "https://labomgd.ch/laboratoire-mgd/",
+  "https://labomgd.ch/politique-de-confidentialite-du-laboratoire/"
+ ],
+ "node/13071933481": [
+  "http://www.bolkart-dental.info/"
+ ],
+ "node/13078123021": [
+  "https://www.europeanoncologylab.com/"
+ ],
+ "node/13096962808": [
+  "https://www.vispiron.systems/munich-battery-lab/"
+ ],
+ "node/13167689924": [
+  "https://www.recipharm.com/about-us/locations/cuxhaven"
+ ],
+ "node/13167689963": [
+  "https://labdiag-de.com/index-de.html"
+ ],
+ "node/13178554926": [
+  "https://ap-dental-gmbh.jimdosite.com/"
+ ],
+ "node/13185719654": [
+  "https://www.verdi-dental.de/"
+ ],
+ "node/13186696244": [
+  "https://www.viollier.ch/"
+ ],
+ "node/13230295138": [
+  "https://www.laves.niedersachsen.de/startseite/wir_uber_uns/institute_fachdezernate/institut-fur-fische-und-fischereierzeugnisse-cuxhaven-73492.html"
+ ],
+ "node/13243001071": [
+  "https://www.opti-lab.de/"
+ ],
+ "node/13270210355": [
+  "https://www.labor-muenster.de/",
+  "https://www.labor-muenster.de/ihr-labor/angebote-fuer/patienten/preisliste/",
+  "https://www.labor-muenster.de/ihr-labor/angebote-fuer/patienten/",
+  "https://www.labor-muenster.de/ihr-labor/angebote-fuer/patienten/befund2go/"
+ ],
+ "node/13272091216": [
+  "https://www.fertas.ch/"
+ ],
+ "node/13275972966": [
+  "https://blutgerinnung-ulm.de/",
+  "https://blutgerinnung-ulm.de/diagnose-und-behandlungsangebot/",
+  "https://blutgerinnung-ulm.de/einsendelabor/"
+ ],
+ "node/13289282950": [
+  "https://www.humangenetik-ulm.de/fuer-aerzte/",
+  "https://www.humangenetik-ulm.de/fuer-aerzte/fuer-praxisteams/informationen-fuer-ihre-patienten/gut-informiert/",
+  "https://www.humangenetik-ulm.de/fuer-aerzte/fuer-praxisteams/informationen-fuer-ihre-patienten/",
+  "https://www.humangenetik-ulm.de/fuer-aerzte/fuer-praxisteams/informationen-fuer-ihre-patienten/einfach-gemacht/"
+ ],
+ "node/13289282951": [
+  "https://www.humangenetik-ulm.de/fuer-aerzte/",
+  "https://www.humangenetik-ulm.de/fuer-aerzte/fuer-praxisteams/informationen-fuer-ihre-patienten/gut-informiert/",
+  "https://www.humangenetik-ulm.de/fuer-aerzte/fuer-praxisteams/informationen-fuer-ihre-patienten/",
+  "https://www.humangenetik-ulm.de/fuer-aerzte/fuer-praxisteams/informationen-fuer-ihre-patienten/einfach-gemacht/"
+ ],
+ "node/13330545315": [
+  "https://fhc.at/"
+ ],
+ "node/13364627955": [
+  "https://www.angewandtehygiene.com/",
+  "https://www.angewandtehygiene.com/leistungen/labor/",
+  "https://www.angewandtehygiene.com/informationen-empfehlungen-merkblaetter/",
+  "https://www.angewandtehygiene.com/leistungen/betriebshygiene/"
+ ],
+ "node/13456160901": [
+  "https://www.cim-ne.ch/"
+ ],
+ "node/13503192993": [
+  "https://www.tshs.eu/",
+  "https://www.tshs.eu/angebotsanfrage-eyesfirst/",
+  "https://www.tshs.eu/angebotsanfrage-trucare/",
+  "https://www.tshs.eu/datenschutzpflichtinformationen/"
+ ],
+ "node/13511822603": [
+  "https://www.bioscientia.de/standorte/gotha/"
+ ],
+ "node/13582038645": [
+  "https://future-dent-rossek.de/"
+ ],
+ "node/13606641700": [
+  "https://www.meindirektlabor.de/standorte/standort/bioscientia-labor-freiburg/"
+ ],
+ "node/13634263268": [
+  "https://lab-ho.com/"
+ ],
+ "node/13677650121": [
+  "https://walkin-labor.ch/",
+  "https://walkin-labor.ch/blockanalysen/safer-sex-bluttest/",
+  "https://walkin-labor.ch/wichtige-informationen/"
+ ],
+ "node/13686178866": [
+  "https://www.labor-westsachsen.de/"
+ ],
+ "node/13753488322": [
+  "https://cyto-hannover.de/",
+  "https://cyto-hannover.de/stellenangebote/"
+ ],
+ "node/13764213317": [
+  "https://thiere-zahntechnik-gera.de/",
+  "https://www.thiere-zahntechnik-gera.de/dentallabor"
+ ],
+ "node/13824946374": [
+  "https://www.bergmueller.at/",
+  "https://www.bergmueller.at/angebot-fitness-gesundheit/",
+  "https://www.bergmueller.at/leistungsdiagnostik/",
+  "https://www.bergmueller.at/leistungssteigerung/"
+ ],
+ "node/13865869701": [
+  "http://groupe3r.ch/irc"
+ ],
+ "node/13895915275": [
+  "https://www.ztm.at/",
+  "https://www.ztm.at/kunden-und-patienteninfo/",
+  "https://www.ztm.at/besondere-leistungen-berufsschule/",
+  "https://www.ztm.at/labor-am-5-oktober-2017-geschlossen/"
+ ],
+ "node/13918617920": [
+  "https://www.medgen-mainz.de/",
+  "https://www.medgen-mainz.de/fuer-patienten/patienteninformationen/",
+  "https://www.medgen-mainz.de/fuer-aerzte-1/diagnostik/leistungsverzeichnis-1/",
+  "https://www.medgen-mainz.de/fuer-aerzte-1/informationen/faq/"
+ ],
+ "node/13938737949": [
+  "https://www.labffm.de/",
+  "https://www.labffm.de/fuer-patienten/",
+  "https://www.labffm.de/labor/"
+ ],
+ "node/13958657693": [
+  "https://www.zahntechnik-kluthe.de/",
+  "https://www.zahntechnik-kluthe.de/fuer-patienten/exakt-was-ich-brauche/",
+  "https://www.zahntechnik-kluthe.de/fuer-patienten/finanzierung/"
+ ],
+ "node/13996030745": [
+  "https://www.dahdental.de/"
+ ],
+ "node/13999831494": [
+  "https://www.dental-diagnostik-zentrum.de/"
+ ],
+ "node/14017890719": [
+  "https://www.ck-paderborn.de/ckp/ueber-uns/standorte/labor.php"
+ ],
+ "node/14039879794": [
+  "https://www.medilab.at/",
+  "https://www.medilab.at/categories/labor/",
+  "https://www.medilab.at/news-kat/wichtige-information-zdiagnostischen-vorgehen-bei-pertussis/",
+  "https://www.medilab.at/news-kat/wichtige-information-zur-androstendion-analyse/"
+ ],
+ "node/14052223201": [
+  "https://www.dentallabor-riewenherm.de",
+  "https://www.dentallabor-riewenherm.de/labor/",
+  "https://www.dentallabor-riewenherm.de/leistungen/"
+ ],
+ "node/14076209501": [
+  "https://genetikum.de/",
+  "https://genetikum.de/fuer-patienten/fachbereiche/faqs-patienten",
+  "https://genetikum.de/leistungsverzeichnis",
+  "https://genetikum.de/news/detail/unser-aktualisiertes-leistungsverzeichnis-ist-jetzt-online"
+ ],
+ "node/14081012349": [
+  "https://www.asz.at"
+ ],
+ "node/14081012350": [
+  "https://bettelheim.at"
+ ],
+ "node/14093249676": [
+  "https://laboklin.de/de-at/",
+  "https://laboklin.de/de-at/leistungen/haematologie-klin-chemie-endokrinologie/haematologie/blutbild/blutbild-gross/",
+  "https://laboklin.de/de-at/leistungen/haematologie-klin-chemie-endokrinologie/haematologie/blutbild/blutbild-klein/",
+  "https://laboklin.de/de-at/leistungen/haematologie-klin-chemie-endokrinologie/haematologie/blutbild/differentialblutbild/"
+ ],
+ "node/14181729263": [
+  "https://www.targetmol.com"
+ ],
+ "node/14184536166": [
+  "https://www.zlz.ch/",
+  "https://www.zlz.ch/patienteninformation",
+  "https://www.zlz.ch/ueber-uns/laborbereiche/notfalllabor-klinik-im-park",
+  "https://www.zlz.ch/ueber-uns/laborbereiche/haematologie"
+ ],
+ "node/14203524723": [
+  "https://www.dkms-lab.de/"
+ ],
+ "node/14229124231": [
+  "https://t-zahnschmiede.de/"
+ ],
+ "node/14257225501": [
+  "https://www.klinikum.uni-heidelberg.de/pathologisches-institut/allgemeine-pathologie/ueber-uns/molekularpathologisches-zentrum-mpz/"
+ ],
+ "node/14265478398": [
+  "https://salk.at/campus-lkh/pathologie"
+ ],
+ "node/14269339087": [
+  "https://salk.at/campus-lkh/zentrallabor-lkh"
+ ],
+ "relation/2017234": [
+  "https://www.helios-kliniken.de/klinik/rottweil.html"
+ ],
+ "relation/2350607": [
+  "https://www.radiologische-allianz.de/standorte/quartier-21"
+ ],
+ "relation/2748543": [
+  "https://zentrum-radiologie.med.uni-rostock.de/",
+  "https://imikro.med.uni-rostock.de/hygiene/informationen-fuer-patienten/mre-patienteninformation/blind-mre-patinfo",
+  "https://imikro.med.uni-rostock.de/hygiene/informationen-fuer-patienten/mre-patienteninformation/blind-mre-patinfo-arabisch",
+  "https://imikro.med.uni-rostock.de/hygiene/informationen-fuer-patienten/mre-patienteninformation/blind-mre-patinfo-deutsch"
+ ],
+ "way/4805807": [
+  "https://www.krankenhaus-nordwest.de/",
+  "https://www.krankenhaus-nordwest.de/medizinische-einrichtungen/institute/neuroradiologie/patienteninformationen/international-patients",
+  "https://www.krankenhaus-nordwest.de/medizinische-einrichtungen/kliniken/onkologie-und-haematologie-im-krankenhaus-nordwest/patienteninformationen/kursangebote",
+  "https://www.krankenhaus-nordwest.de/medizinische-einrichtungen/institute/labormedizin-mikrobiologie-und-krankenhaushygiene/schwerpunkte-labormedizin"
+ ],
+ "relation/8743422": [
+  "https://www.uke.de/"
+ ],
+ "way/10522165": [
+  "https://www.klinikum-braunschweig.de",
+  "https://klinikum-braunschweig.de/patienten/PatienteninformationenB14_15",
+  "https://klinikum-braunschweig.de/patienten/datenschutzinformation-patientenportal",
+  "https://klinikum-braunschweig.de/aktuelles-veranstaltungen/patientenzimmer/patientenzimmer-der-zukunft"
+ ],
+ "relation/10674140": [
+  "https://www.bwkrankenhaus.de/de/bundeswehrzentralkrankenhaus-koblenz",
+  "https://www.bwkrankenhaus.de/de/bundeswehrzentralkrankenhaus-koblenz/informationen-fuer-aerzte-und-patienten",
+  "https://www.bwkrankenhaus.de/de/bundeswehrzentralkrankenhaus-koblenz/informationen-fuer-aerzte-und-patienten/besucherregelung",
+  "https://www.bwkrankenhaus.de/de/bundeswehrzentralkrankenhaus-koblenz/informationen-fuer-aerzte-und-patienten/bibliothek"
+ ],
+ "relation/10723649": [
+  "https://www.mhh.de",
+  "https://www.mhh.de/kliniken-und-spezialzentren/klinik-fuer-psychiatrie-sozialpsychiatrie-und-psychotherapie/ambulante-behandlungsangebote/start/patienteninformation/information-fuer-patienten",
+  "https://www.mhh.de/kliniken-und-spezialzentren/klinik-fuer-psychiatrie-sozialpsychiatrie-und-psychotherapie/ambulante-behandlungsangebote/start/patienteninformation/information-fuer-patienten/aktuelles",
+  "https://www.mhh.de/kliniken-und-spezialzentren/klinik-fuer-psychiatrie-sozialpsychiatrie-und-psychotherapie/ambulante-behandlungsangebote/start/patienteninformation/information-fuer-patienten/archiv"
+ ],
+ "relation/10788747": [
+  "http://vk.shg-kliniken.de",
+  "https://www.shg-kliniken.de/idar-oberstein/patienten-besucher/aktuelle-informationen-zum-brand/",
+  "https://www.shg-kliniken.de/idar-oberstein/patienten-besucher/patientenfuersprecher/",
+  "https://www.shg-kliniken.de/merzig/patienten-besucher/patientenfuersprecher/"
+ ],
+ "way/13640801": [
+  "https://www.krankenhaus-kiel.de/",
+  "https://www.krankenhaus-kiel.de/aktuelles/weltosteoporosetag-osteoporose-bei-jungen-menschen-ein-vernachlaessigtes-problem-patienten-informationsveranstaltung-am-17-oktober-18-bis-20-uhr/",
+  "https://www.krankenhaus-kiel.de/aktuelles/aerger-mit-gallensteinen-patienteninformations-veranstaltung-einfach-gut-informiert-am-28-februar-18-bis-19-uhr/",
+  "https://www.krankenhaus-kiel.de/aktuelles/kostenlose-patienteninfoveranstaltung-nieren-und-harnleitersteine-richtig-behandeln-am-25-februar-2025/"
+ ],
+ "relation/15865542": [
+  "https://www.elbland-reha.de/",
+  "https://www.elbland-reha.de/neurologie/allgemeine-informationen",
+  "https://www.elbland-reha.de/neurologie/therapieangebot-phase-b",
+  "https://www.elbland-reha.de/neurologie/therapieangebot-phase-c"
+ ],
+ "relation/18380217": [
+  "https://www.solothurnerspitaeler.ch/unsere-spitaeler/kantonsspital-olten/",
+  "https://www.solothurnerspitaeler.ch/unsere-spitaeler/kantonsspital-olten/patienten-angehoerige/kosten-versicherung",
+  "https://www.solothurnerspitaeler.ch/unsere-spitaeler/kantonsspital-olten/patienten-angehoerige/kosten-versicherung/mehr-komfort-fuer-zusatzversicherte",
+  "https://www.solothurnerspitaeler.ch/unsere-spitaeler/kantonsspital-olten/patienten-angehoerige/ratgeber-ueber-patientenrechte-und-pflichten"
+ ],
+ "relation/21409466": [
+  "https://www.hancken.de/",
+  "https://www.hancken.de/info-lutathera-therapie/",
+  "https://www.hancken.de/info-pluvicto-therapie/",
+  "https://www.hancken.de/info-radiojodtherapie/"
+ ],
+ "way/25318953": [
+  "https://www.helios-gesundheit.de/kliniken/schwelm/"
+ ],
+ "way/25449545": [
+  "https://www.vinzenz-klinik.de/"
+ ],
+ "way/28490393": [
+  "https://www.ukgm.de"
+ ],
+ "way/28902971": [
+  "https://www.helios-gesundheit.de/standorte-angebote/kliniken/erfurt"
+ ],
+ "way/29301902": [
+  "https://www.stpoelten.lknoe.at/",
+  "https://stpoelten.lknoe.at/fuer-patienten/patienteninfos/informationen-zum-klinikaufenthalt/patientenrechte",
+  "https://stpoelten.lknoe.at/fuer-patienten/patienteninfos/informationen-zum-klinikaufenthalt",
+  "https://stpoelten.lknoe.at/fuer-patienten/patienteninfos/informationen-zum-klinikaufenthalt/entlassung"
+ ],
+ "way/30047070": [
+  "https://rzm.de/",
+  "https://rzm.de/kardio-ct-kostenuebernahme/",
+  "https://rzm.de/knochendichtemessung-muenchen/",
+  "https://rzm.de/knochendichtemessung-zur-vorsorge/"
+ ],
+ "way/30631242": [
+  "https://www.helios-gesundheit.de/kliniken/berlin-klinikum-emil-von-behring/"
+ ],
+ "way/31284439": [
+  "https://www.krankenhaus-waldfriede.de/",
+  "https://www.krankenhaus-waldfriede.de/ambulantes-leistungsangebot",
+  "https://www.krankenhaus-waldfriede.de/informationen-f%C3%BCr-patienten",
+  "https://www.krankenhaus-waldfriede.de/stationaeres-leistungsangebot"
+ ],
+ "way/31976973": [
+  "https://www.rhne.ch",
+  "https://www.rhne.ch/espace-patient/droits/droit-patient",
+  "https://www.rhne.ch/espace-patient/droits/info-consentement",
+  "https://www.rhne.ch/espace-pro/adresser-patient/adresser-patient-presta-adultes"
+ ],
+ "way/37855880": [
+  "https://www.ilm-kreis-kliniken.de/",
+  "https://www.ilm-kreis-kliniken.de/fachbereiche/urologie/unser-leistungsangebot-im-ueberblick/",
+  "https://www.ilm-kreis-kliniken.de/fachbereiche/gefaesschirurgie/shuntanlagen-fuer-dialysepatienten/",
+  "https://www.ilm-kreis-kliniken.de/fachbereiche/innere-medizin-geriatrie/der-aeltere-patient-im-mittelpunkt/"
+ ],
+ "way/41773223": [
+  "http://www.strahlentherapie-wesel.com/"
+ ],
+ "way/42793842": [
+  "https://rgz-holzminden.de/"
+ ],
+ "way/48992251": [
+  "https://www.vivantes.de/wenckebach-klinikum"
+ ],
+ "way/49257022": [
+  "https://www.rhne.ch/",
+  "https://www.rhne.ch/espace-patient/droits/droit-patient",
+  "https://www.rhne.ch/espace-patient/droits/info-consentement",
+  "https://www.rhne.ch/espace-pro/adresser-patient/adresser-patient-presta-adultes"
+ ],
+ "way/51681572": [
+  "https://www.klinik-ebe.de/",
+  "https://www.klinik-ebe.de/abteilungen-zentren/medizinische-klinik-ii-innere-medizin-kardiologie/herzkatheterlabor",
+  "https://www.klinik-ebe.de/karriere-ausbildung/berufsfachschule-fuer-pflege/infos-zur-bewerbung",
+  "https://www.klinik-ebe.de/patienten-besucher"
+ ],
+ "way/52133801": [
+  "http://www.med-in-mainz.de/",
+  "https://www.med-in-mainz.de/startseite/slides/praxen/labormedizin-mainz/labor-mainz-1.php",
+  "https://www.med-in-mainz.de/startseite/med-aktuell/aktuelle-meldungen/2017-01-Osteoporose-gebrechliche-Knochen.php",
+  "https://www.med-in-mainz.de/startseite/med-aktuell/aktuelle-meldungen/2017-09-stellenangebot_haemaonko.php"
+ ],
+ "way/58661139": [
+  "https://radiologie-bautzen.de/"
+ ],
+ "way/69564042": [
+  "https://www.helios-gesundheit.de/standorte-angebote/kliniken/muenchen-perlach/"
+ ],
+ "way/72146709": [
+  "https://auva.at/gesundheitseinrichtungen/ukh-linz",
+  "https://auva.at/gesundheitseinrichtungen/ukh-linz/schwerpunkte/labor"
+ ],
+ "way/79852474": [
+  "https://www.radiologie-ac.de/",
+  "https://www.radiologie-ac.de/leistungen/knochendichtemessung-dxa-aachen/",
+  "https://www.radiologie-ac.de/vorsorge/osteoporose-diagnostik-dxa-messung-aachen/",
+  "https://www.radiologie-ac.de/leistungen/"
+ ],
+ "way/80172097": [
+  "https://www.helios-gesundheit.de/standorte-angebote/kliniken/meiningen/"
+ ],
+ "way/85877561": [
+  "https://www.visiorad.de/",
+  "https://www.visiorad.de/karriere-katheterlabor",
+  "https://www.visiorad.de/leistungen",
+  "https://www.visiorad.de/patienten"
+ ],
+ "way/90501896": [
+  "https://www.ameos.eu/standorte/ameos-ost/haldensleben/ameos-klinikum-haldensleben/"
+ ],
+ "way/90991695": [
+  "https://klinikum-leer.de/",
+  "https://klinikum-leer.de/ausgezeichnet-transplantationsbeauftragten-team-im-klinikum-leer-erhaelt-organspendepreis-fuer-besonderes-engagement/",
+  "https://klinikum-leer.de/einladung-zum-infotag-im-vita-gesundheitstraining-und-wellness/",
+  "https://klinikum-leer.de/fachinformatiker-fuer-systemintegration-m-w-d/"
+ ],
+ "way/93317977": [
+  "https://www.mvz-drz.de/",
+  "https://www.mvz-drz.de/portfolio-items/osteoporose-frueherkennung/"
+ ],
+ "way/93637199": [
+  "https://www.medic-center-nuernberg.de",
+  "http://www.medic-center-nuernberg.de/Fachbereiche/Radiologie/DXA-Knochendichtemessung.html",
+  "http://www.medic-center-nuernberg.de/Fachbereiche/Zusatzleistungen-Themen.html",
+  "http://www.medic-center-nuernberg.de/Fachbereiche/Zusatzleistungen-Themen/Antibiotika.html"
+ ],
+ "way/94699330": [
+  "http://www.aerzteforum-hallein.at/"
+ ],
+ "way/98024539": [
+  "http://www.marien-hospital-bonn.de/kooperationen/aerztehaus-praxen-am-st-marien.html"
+ ],
+ "way/99756462": [
+  "https://kreisklinikenkassel.de/hofgeismar/"
+ ],
+ "way/115396648": [
+  "https://www.zrn-info.de/",
+  "https://www.zrn-info.de/preis-fuer-patienten-fortbildungsreihe-wir-erklaeren-medizin/",
+  "https://www.zrn-info.de/grosser-preis-des-mittelstands/",
+  "https://www.zrn-info.de/patienten-fortbildungsreihe/"
+ ],
+ "way/115834786": [
+  "https://www.linz.diakonissen.at",
+  "https://www.linz.diakonissen.at/aufenthalt-service/auf-der-station-3/patientinnenservice/",
+  "https://www.linz.diakonissen.at/aufenthalt-service/informationen-fuer-besucherinnen/",
+  "https://www.linz.diakonissen.at/aufenthalt-service/informationen-fuer-besucherinnen/besuchszeiten/"
+ ],
+ "way/124086076": [
+  "https://www.kliniken-leipziger-land.de/"
+ ],
+ "way/128213060": [
+  "https://www.sbk-vs.de/"
+ ],
+ "way/129346361": [
+  "https://www.grabowski-hamm.de/start"
+ ],
+ "way/130996867": [
+  "https://www.helios-gesundheit.de/ambulant/mvz-kronach/"
+ ],
+ "way/132056990": [
+  "https://www.johannesstift-diakonie.de/medizinische-versorgung/martin-luther-krankenhaus",
+  "https://www.johannesstift-diakonie.de/medizinische-versorgung/martin-luther-krankenhaus/aufenthalt/allgemeine-informationen",
+  "https://www.johannesstift-diakonie.de/medizinische-versorgung/martin-luther-krankenhaus/aufenthalt/allgemeine-informationen/ethikberatung",
+  "https://www.johannesstift-diakonie.de/medizinische-versorgung/martin-luther-krankenhaus/aufenthalt/allgemeine-informationen/mahlzeiten"
+ ],
+ "way/135190840": [
+  "https://www.klinikum-stuttgart.de/ueber-uns/struktur/standorte/katharinenhospital.html"
+ ],
+ "way/137426401": [
+  "http://www.ilm-kreis-kliniken.de",
+  "https://www.ilm-kreis-kliniken.de/fachbereiche/urologie/unser-leistungsangebot-im-ueberblick/",
+  "https://www.ilm-kreis-kliniken.de/fachbereiche/gefaesschirurgie/shuntanlagen-fuer-dialysepatienten/",
+  "https://www.ilm-kreis-kliniken.de/fachbereiche/innere-medizin-geriatrie/der-aeltere-patient-im-mittelpunkt/"
+ ],
+ "way/138150297": [
+  "https://www.vivantes.de/knk/"
+ ],
+ "way/141806640": [
+  "https://www.klinik-ellwangen.de/"
+ ],
+ "way/147048995": [
+  "https://radiologie-duisburg.de/",
+  "https://radiologie-duisburg.de/leistungsspektrum/",
+  "https://radiologie-duisburg.de/leistungsspektrum/computertomographie/",
+  "https://radiologie-duisburg.de/leistungsspektrum/digitale-mammographie-und-tomosynthese/"
+ ],
+ "way/154525952": [
+  "https://aerztehaus.wien/"
+ ],
+ "way/154830760": [
+  "https://www.fruehwald.at/",
+  "https://fruehwald.at/knochendichtemessung/",
+  "https://fruehwald.at/osteoporose-ambulanz/",
+  "https://fruehwald.at/qsm_quiz/osteoporose-risiko-test-fuer-frauen/"
+ ],
+ "way/154943178": [
+  "http://www.mrt-mistelbach.at/"
+ ],
+ "way/159052498": [
+  "https://www.hancken.de/klinik/radiologische-praxis-buxtehude/"
+ ],
+ "way/160900623": [
+  "https://www.bethanien-moers.de",
+  "https://www.bethanien-moers.de/aktuelles/aktuelles/krankenhaus-bethanien--frischgebackene-expertin-fur-aromapflege-mareike-frenck-erweitert-angebot-fur-patient-innen-~a3909",
+  "https://www.bethanien-moers.de/aktuelles/aktuelles/leben-ohne-schmerzen--alles-rund-um-das-thema-kunstgelenk---informative-und-gemutliche-patientenveranstaltung-mit-kaffee-und-kuchen-im-krankenhaus-bethanien-moers~a2920",
+  "https://www.bethanien-moers.de/aktuelles/aktuelles/leben-ohne-schmerzen--alles-rund-um-das-thema-kunstgelenk---informative-und-gemutliche-patientenveranstaltung-mit-kaffee-und-kuchen-im-krankenhaus-bethanien-moers~a3299"
+ ],
+ "way/161404065": [
+  "https://www.helios-gesundheit.de/kliniken/burg/"
+ ],
+ "way/168249085": [
+  "https://www.radiologie-sauerland.de/praxis/praxis-luedenscheid.html"
+ ],
+ "way/171387618": [
+  "https://www.facharztzentrum-regensburg.de/",
+  "https://www.facharztzentrum-regensburg.de/patientenmagazin/haema-erweitert-angebot/",
+  "https://www.facharztzentrum-regensburg.de/%C3%A4rzte-und-fachbereiche/laboratoriumsmedizin/",
+  "https://www.facharztzentrum-regensburg.de/%C3%A4rzte-und-fachbereiche/laboratoriumsmedizin/team/"
+ ],
+ "way/179847844": [
+  "https://radiologie-vorderpfalz.de/"
+ ],
+ "way/184252760": [
+  "https://www.octamed-goerlitz.de",
+  "https://gastroenterologie.octamed-goerlitz.de/gastroenterologie/infoblaetter",
+  "https://gastroenterologie.octamed-goerlitz.de/gastroenterologie/leistungen",
+  "https://gastroenterologie.octamed-goerlitz.de/gastroenterologie/stellenangebot"
+ ],
+ "way/197753992": [
+  "https://radiologie-diagnostik-saar.de/st-wendel/"
+ ],
+ "way/206568528": [
+  "https://www.radiologie-wien.at/",
+  "https://www.radiologie-wien.at/aerzteinformation",
+  "https://www.radiologie-wien.at/dexa",
+  "https://www.radiologie-wien.at/leistungen"
+ ],
+ "way/206817866": [
+  "http://www.klinikum-altenburgerland.de/",
+  "https://klinikum-altenburgerland.de/das-klinikum/oeffentlichkeit-und-presse/pressemitteilungen/2015/zeitweilige-verlegung-der-patienteninformation-im-klinikum-altenburger-land.html",
+  "https://klinikum-altenburgerland.de/das-klinikum/oeffentlichkeit-und-presse/pressemitteilungen/2023/besucherinformation-fuer-corona-patienten.html",
+  "https://klinikum-altenburgerland.de/das-klinikum/rechtliches/stabsstelle-datenschutz/informationspflicht-fur-patienten.html"
+ ],
+ "way/220736683": [
+  "https://gesundheitszentrum-wildau.de/"
+ ],
+ "way/227758795": [
+  "https://www.bdt-erlangen.de/"
+ ],
+ "way/233563519": [
+  "https://www.strahlentherapie-rheinpfalz.de/praxis-neustadt"
+ ],
+ "way/237890004": [
+  "https://www.radiologieroedler.at"
+ ],
+ "way/250614108": [
+  "http://www.med22.at"
+ ],
+ "way/253873718": [
+  "https://www.helios-gesundheit.de/kliniken/boerdeklinik/"
+ ],
+ "way/262650655": [
+  "http://radiologie-idar-oberstein.com/"
+ ],
+ "way/265108268": [
+  "https://www.mrt-koeln.de/",
+  "https://www.mrt-koeln.de/offenes-mrt-fuer-angstpatienten/informationen-zur-praxis-fuer-offenes-mrt-in-koeln/",
+  "https://www.mrt-koeln.de/patienteninfos/",
+  "https://www.mrt-koeln.de/patienteninfos/ki-im-mrt/"
+ ],
+ "way/275303014": [
+  "https://www.dieradiologen-da.de/",
+  "https://www.dieradiologen-da.de/diagnostik/knochendichtemessung-dexa-scan",
+  "https://www.dieradiologen-da.de/diagnostik/hochleistungs-kernspintomographie-3-tesla-mrt",
+  "https://www.dieradiologen-da.de/vorsorgemedizin/osteoporose-fr%C3%BCherkennung"
+ ],
+ "way/282949547": [
+  "http://www.rkk-apolda.de"
+ ],
+ "way/290370410": [
+  "http://www.ct-mrt.com/",
+  "https://ct-mrt.com/ct-untersuchungen/leistungen-ct/",
+  "https://ct-mrt.com/informationen/",
+  "https://ct-mrt.com/informationen/bewilligungspflicht/"
+ ],
+ "node/291637702": [
+  "https://www.sportklinik.de/",
+  "https://www.sportklinik.de/patienteninformation/info-material",
+  "https://www.sportklinik.de/patienteninformation/info-material/op-broschuere-1",
+  "https://www.sportklinik.de/patienteninformation/info-material/therapie-leitfaeden"
+ ],
+ "node/291686420": [
+  "http://www.gesundheitszentrum-kiel-mitte.de/de/home/index.php"
+ ],
+ "way/304455456": [
+  "https://www.thueringen-kliniken.de/",
+  "https://www.thueringen-kliniken.de/kliniken-zentren/klinik-fuer-allgemein-viszeral-und-thoraxchirurgie/informationen-fuer-adipositaspatienten",
+  "https://www.thueringen-kliniken.de/kliniken-zentren/klinik-fuer-allgemein-viszeral-und-thoraxchirurgie/informationen-fuer-darmkrebspatienten",
+  "https://www.thueringen-kliniken.de/kliniken-zentren/klinik-fuer-allgemein-viszeral-und-thoraxchirurgie/informationen-fuer-patienten"
+ ],
+ "way/306823804": [
+  "https://www.gesundheitszentrum-marburg.de/aerztehaus2-0"
+ ],
+ "node/309692978": [
+  "https://www.radiologie-rottalinn.de/"
+ ],
+ "node/321226884": [
+  "https://www.radiologie-ottobrunn.de/",
+  "https://radiologie-ottobrunn.de/diagnostik/knochendichtemessung-dxa-ihre-osteoporose-vorsorge-in-der-radiologie-ottobrunn/",
+  "https://radiologie-ottobrunn.de/leistungen/dxa-methode/",
+  "https://radiologie-ottobrunn.de/leistungen/knochendichtemessung_muenchen/"
+ ],
+ "way/327135561": [
+  "http://www.hufeland.de/",
+  "https://www.hufeland.de/fachbereiche/institut-fuer-infektiologie-und-pathobiologie-labor-krankenhaushygiene/arbeitsbereich-labor",
+  "https://www.hufeland.de/klinikum/karriere/stellenangebote/ausbildung/it-fachinformatiker-mwd-fuer-systemintegration",
+  "https://www.hufeland.de/patient/service-vor-ort/patientenfuersprecher"
+ ],
+ "way/332307795": [
+  "https://www.healthragaz.ch/"
+ ],
+ "way/346589966": [
+  "https://www.medneo.com/standorte/mrt-potsdam/"
+ ],
+ "way/355536318": [
+  "http://www.radioonkologie.ch"
+ ],
+ "way/379992253": [
+  "https://www.privatradiologie-regensburg.de/",
+  "https://www.privatradiologie-regensburg.de/angstpatienten/",
+  "https://www.privatradiologie-regensburg.de/kostenerstattung/"
+ ],
+ "way/380400580": [
+  "https://www.johannesstift-diakonie.de/medizinische-versorgung/evangelisches-krankenhaus-hubertus",
+  "https://www.johannesstift-diakonie.de/medizinische-versorgung/evangelisches-krankenhaus-hubertus/aufenthalt/allgemeine-informationen",
+  "https://www.johannesstift-diakonie.de/medizinische-versorgung/evangelisches-krankenhaus-hubertus/aufenthalt/allgemeine-informationen/appartements-am-hubertus",
+  "https://www.johannesstift-diakonie.de/medizinische-versorgung/evangelisches-krankenhaus-hubertus/aufenthalt/allgemeine-informationen/ethikberatung"
+ ],
+ "way/380548095": [
+  "https://www.klinikum-westmuensterland.de/bocholt/"
+ ],
+ "way/392957175": [
+  "https://www.radiologie-schoenefeld.de/",
+  "https://www.radiologie-schoenefeld.de/informationen-fuer-aerzte/aktuelle-informationen.html",
+  "https://www.radiologie-schoenefeld.de/praxis/healthdataspace/informationen-patienten.html",
+  "https://www.radiologie-schoenefeld.de/informationen-fuer-aerzte/terminanfrage-ueberweiser.html"
+ ],
+ "way/398683625": [
+  "https://www.ostalbklinikum.de"
+ ],
+ "way/415856990": [
+  "https://www.gesundheitszentrum-wetterau.de"
+ ],
+ "node/417091000": [
+  "https://www.conradia.de/radiologie-muenchen-schwabing/"
+ ],
+ "node/425476630": [
+  "http://www.wienkav.at/kav/kfj/ZeigeAnsprech.asp?ID=384"
+ ],
+ "way/481785163": [
+  "https://www.diagnosepraxis.at/",
+  "https://www.diagnosepraxis.at/partner/leistungssport-zentrum-suedstadt/",
+  "https://www.diagnosepraxis.at/partner/leistungszentrum-bresnik/"
+ ],
+ "way/490985730": [
+  "https://www.mvz-waldkraiburg.de/"
+ ],
+ "way/536051439": [
+  "https://www.roentgen-eisenstadt.at/",
+  "https://roentgen-eisenstadt.at/leistungen/"
+ ],
+ "way/536390909": [
+  "https://www.kliniken-hochfranken.de/",
+  "https://www.kliniken-hochfranken.de/organisation-kliniken/news/detail/troestende-begleiter-fuer-kleine-patientinnen-und-patienten/",
+  "https://www.kliniken-hochfranken.de/patienten-besucher/besucherinformationen/",
+  "https://www.kliniken-hochfranken.de/patienten-besucher/elektronische-patientenakte/"
+ ],
+ "way/539172078": [
+  "https://www.kliniken-heidenheim.de/"
+ ],
+ "way/546562698": [
+  "https://www.medical-center-baden-baden.de/"
+ ],
+ "way/586660653": [
+  "https://www.medius-kliniken.de/standorte/medius-klinik-nuertingen/",
+  "https://www.medius-kliniken.de/standorte/medius-klinik-nuertingen/patienten-und-angehoerige/ihr-aufenthalt-in-der-medius-klinik-nuertingen/patientenzimmer/",
+  "https://www.medius-kliniken.de/standorte/medius-klinik-nuertingen/patienten-und-angehoerige/ihr-aufenthalt-in-der-medius-klinik-nuertingen/wahlleistung/",
+  "https://www.medius-kliniken.de/standorte/medius-klinik-nuertingen/fachbereiche/geburtshilfe/informationsabend/"
+ ],
+ "way/610616610": [
+  "http://www.irad-ka.de",
+  "https://www.irad-ka.de/unsere-leistungen/knochendichtemessung-dxa/",
+  "https://www.irad-ka.de/patienteninformationen-downloads/",
+  "https://www.irad-ka.de/category/stellenangebote/"
+ ],
+ "node/612811382": [
+  "https://rzm.berlin/praxis"
+ ],
+ "node/623260813": [
+  "https://www.mvz-neumaier.de/standorte/regensburg-castra-regina-center"
+ ],
+ "way/625512684": [
+  "https://www.hancken.de/klinik/mvz-dr-hancken-rotenburg/"
+ ],
+ "way/635401729": [
+  "https://www.strahlentherapiefreising.de/"
+ ],
+ "way/639446412": [
+  "https://www.heidekreis-klinikum.de/"
+ ],
+ "node/660953130": [
+  "https://www.dz-liesing.at/"
+ ],
+ "way/676000489": [
+  "https://www.eoc.ch/Ospedali-e-Istituti/Ospedale-Regionale-di-Bellinzona-e-Valli/Bellinzona/Presentazione.html"
+ ],
+ "way/686629699": [
+  "https://www.krankenhaus-warstein.de/"
+ ],
+ "way/687547760": [
+  "https://iris-radiologie.ch/trois-lacs/"
+ ],
+ "way/692952033": [
+  "http://www.radiologen-biberach.de"
+ ],
+ "way/706095879": [
+  "https://www.waldklinikumgera.de/",
+  "https://www.waldklinikumgera.de/ihr-aufenthalt/rund-um-ihren-aufenthalt/unsere-serviceleistungen-fuer-ihren-angenehmen-aufenthalt/",
+  "https://www.waldklinikumgera.de/karriere/kurzinfosion/",
+  "https://www.waldklinikumgera.de/news/default-6a2e452072/hohe-qualitaet-bei-der-behandlung-von-lungenkrebspatienten-bescheinigt/"
+ ],
+ "way/733194267": [
+  "https://strahlentherapie-harburg.de/",
+  "https://strahlentherapien-hamburg.de/patienteninformationen/patienteninformationen-zum-datenschutz/",
+  "https://strahlentherapien-hamburg.de/patienteninformationen/",
+  "https://strahlentherapien-hamburg.de/patienteninformationen/behandlungsplan-bestrahlung/"
+ ],
+ "way/766272579": [
+  "https://www.radiologiepraxis.at/",
+  "https://www.radiologiepraxis.at/patienteninfo/",
+  "https://www.radiologiepraxis.at/sliders-category/knochendichtemessung/",
+  "https://www.radiologiepraxis.at/untersuchungen/knochendichtemessung/"
+ ],
+ "node/771204400": [
+  "https://rodiag.ch/"
+ ],
+ "way/776550447": [
+  "http://www.nuklearmedizin-jena.de"
+ ],
+ "way/797881030": [
+  "https://www.greenscan-burbach.de/kontakt-anfahrt/"
+ ],
+ "way/803298829": [
+  "https://www.bahr-gmbh.com/",
+  "https://www.bahr-gmbh.com/karriere/stellenangebote/stellenangebot",
+  "https://www.bahr-gmbh.com/karriere/stellenangebote/stellenangebot/auszubildende-zum-zur-einzelhandelskaufmann-frau",
+  "https://www.bahr-gmbh.com/karriere/stellenangebote/stellenangebot/auszubildender-orthopaedieschuhmacher-handwerk"
+ ],
+ "node/811413683": [
+  "https://www.irnb.de"
+ ],
+ "node/824258017": [
+  "https://augsburg.die-radiologie.de/praxen/schaezlerstrasse"
+ ],
+ "node/824667341": [
+  "https://www.radiologie-augsburg.de/",
+  "https://www.radiologie-augsburg.de/job/datenschutzinformationen-zu-bewerbungen/"
+ ],
+ "way/851774743": [
+  "https://www.radiologie-rottalinn.de/"
+ ],
+ "way/895072965": [
+  "https://www.ooeg.at/sk/gm"
+ ],
+ "way/899232345": [
+  "https://www.waldkliniken-eisenberg.de"
+ ],
+ "way/907334583": [
+  "https://www.krankenhaus-reinbek.de/",
+  "https://www.krankenhaus-reinbek.de/patienten-besucher/informationen-fuer-patienten/anregungen-beschwerden/datenschutz-patienten",
+  "https://www.krankenhaus-reinbek.de/patienten-besucher/informationen-fuer-patienten",
+  "https://www.krankenhaus-reinbek.de/patienten-besucher/informationen-fuer-patienten/anregungen-beschwerden"
+ ],
+ "way/909186995": [
+  "https://www.stauferklinikum.de/de/index.php"
+ ],
+ "node/946162479": [
+  "http://www.neuroradiologie-kiel.uk-sh.de"
+ ],
+ "way/946815006": [
+  "https://www.artemed-muenchen-sued.de/"
+ ],
+ "way/994837472": [
+  "https://scheibbs.lknoe.at/",
+  "https://scheibbs.lknoe.at/fuer-patienten/patienteninfos/informationen-zum-klinikaufenthalt",
+  "https://scheibbs.lknoe.at/fuer-patienten/patienteninfos/informationen-zum-klinikaufenthalt/entlassung/checkout",
+  "https://scheibbs.lknoe.at/fuer-patienten/patienteninfos/informationen-zum-klinikaufenthalt/telefon-radio-und-fernsehen"
+ ],
+ "node/1027312054": [
+  "https://www.radiologie-aachen-land.de/"
+ ],
+ "way/1126993180": [
+  "https://www.helios-gesundheit.de/standorte-angebote/kliniken/dachau/"
+ ],
+ "way/1161699380": [
+  "https://www.klinikum-karlsbad.de/",
+  "https://www.klinikum-karlsbad.de/karriere/gesundheits-und-krankenpflegeschule/freizeitangebote/",
+  "https://www.klinikum-karlsbad.de/news/2021/altersmedizinische-expertise-fuer-traumatologische-patienten/",
+  "https://www.klinikum-karlsbad.de/news/2021/kabelloser-mini-herzschrittmacher-schuetzt-patienten-mit-haeufiger-herzrhythmusstoerung/"
+ ],
+ "way/1164818366": [
+  "https://www.athleticum.de/"
+ ],
+ "node/1244836482": [
+  "https://www.radiologiezentrum-heilbronn.de/"
+ ],
+ "way/1267632018": [
+  "https://www.klinikum-nf.de/kliniken-praxen/rgz-toenning/"
+ ],
+ "way/1271102549": [
+  "https://www.helios-gesundheit.de/kliniken/duisburg-homberg/"
+ ],
+ "way/1308544299": [
+  "https://www.radiologie-rothenburg.de/",
+  "https://www.radiologie-ansbach-mittelfranken.de/faq/"
+ ],
+ "way/1318803872": [
+  "https://www.med360grad.de/radiologie-radevormwald"
+ ],
+ "node/1346930010": [
+  "https://www.radiologie-luebeck.de/",
+  "https://www.radiologie-luebeck.de/leistungen/knochendichte",
+  "https://www.radiologie-luebeck.de/leistungen/computertomographie",
+  "https://www.radiologie-luebeck.de/leistungen/mammadiagnostik"
+ ],
+ "way/1353805061": [
+  "https://www.helios-gesundheit.de/kliniken/pirna/"
+ ],
+ "way/1353901071": [
+  "https://centremedicalmoudon.ch"
+ ],
+ "node/1366353398": [
+  "https://www.radiologie-wittmund.de/"
+ ],
+ "node/1400108855": [
+  "https://www.rdtm.de/"
+ ],
+ "node/1430100390": [
+  "https://www.radiologie-bitburg.de/",
+  "https://www.radiologie-bitburg.de/leistungen"
+ ],
+ "way/1447230338": [
+  "https://www.johanniter.de/johanniter-kliniken/stendal",
+  "https://www.johanniter.de/johanniter-kliniken/stendal/patienten-und-angehoerigenservice/aufnahme-und-vorbereitung/unsere-patientenzimmer/",
+  "https://www.johanniter.de/johanniter-kliniken/stendal/patienten-und-angehoerigenservice/aufnahme-und-vorbereitung/unsere-wahlleistungen/",
+  "https://www.johanniter.de/johanniter-kliniken/stendal/patienten-und-angehoerigenservice/aufnahme-und-vorbereitung/zuzahlung/kosten/"
+ ],
+ "way/1470390941": [
+  "https://aerzte-albrecht-duerer-platz.de/"
+ ],
+ "node/1552689607": [
+  "https://www.radiologis.de/",
+  "https://www.radiologis.de/patienteninformation-zum-datenschutz",
+  "https://www.radiologis.de/Sonderuntersuchungen/knochendichtemessung-risiko-erkennen-und-einschraenken"
+ ],
+ "node/1629958223": [
+  "http://www.radiologie-mannheim.de",
+  "https://www.radiologie-mannheim.de/therapie-praevention/osteoporose-frueherkennung-osteodensitometrie/",
+  "https://www.radiologie-mannheim.de/aktuelles/news-details/article/covid-19-informationen/",
+  "https://www.radiologie-mannheim.de/aktuelles/news-details/article/entspanntes-parken-fuer-rzm-patienten/"
+ ],
+ "node/1642273310": [
+  "http://brustzentrum-goettingen.de/"
+ ],
+ "node/1658996876": [
+  "http://www.radiologie-eckernfoerde.de/",
+  "https://www.radiologie-eckernfoerde.de/kopie-von-kontakt-info",
+  "https://www.radiologie-eckernfoerde.de/leistungen"
+ ],
+ "node/1673493737": [
+  "http://www.rnz-weiden.de/"
+ ],
+ "node/1712527304": [
+  "https://www.roentgen-hollabrunn.at/"
+ ],
+ "node/1758225816": [
+  "https://www.alprad-radiologie.de/",
+  "https://www.alprad-radiologie.de/kompetenzen/dxa",
+  "https://www.alprad-radiologie.de/stellenangebote"
+ ],
+ "node/1762397743": [
+  "http://heidenheimer-radiologie.de/"
+ ],
+ "node/1776079424": [
+  "https://rad-nuk-freiburg.de"
+ ],
+ "node/1817535671": [
+  "https://strahlentherapie-halle.de/"
+ ],
+ "node/1860234530": [
+  "https://www.radiologie-lb.de/",
+  "https://www.radiologie-lb.de/patienteninfo/faq/",
+  "https://www.radiologie-lb.de/category/patienteninfo/",
+  "https://www.radiologie-lb.de/patienteninfo/"
+ ],
+ "node/1862089985": [
+  "https://www.radiologie-linz.at"
+ ],
+ "node/1877859720": [
+  "https://www.hausdoc.com/",
+  "https://www.hausdoc.com/leistungen/allgemeine-leistungen/laboruntersuchungen",
+  "https://www.hausdoc.com/leistungen/allgemeine-leistungen/laboruntersuchungen/nahrungsmittel-unvertraeglichkeit",
+  "https://www.hausdoc.com/leistungen/gesundheitsleistungen/diagnostik/laboruntersuchungen"
+ ],
+ "node/1927471877": [
+  "http://krankenhaus.dornbirn.at/"
+ ],
+ "node/1974936511": [
+  "https://www.praxis-strahlentherapie-berlin.de/"
+ ],
+ "node/2022698244": [
+  "https://www.radiologie-mannheim.de/",
+  "https://www.radiologie-mannheim.de/therapie-praevention/osteoporose-frueherkennung-osteodensitometrie/",
+  "https://www.radiologie-mannheim.de/aktuelles/news-details/article/covid-19-informationen/",
+  "https://www.radiologie-mannheim.de/aktuelles/news-details/article/entspanntes-parken-fuer-rzm-patienten/"
+ ],
+ "node/2037980561": [
+  "https://www.radiologie-bayreuth.de/",
+  "https://www.radiologie-bayreuth.de/leistungen-und-kompetenzen/knochendichtemessung/",
+  "https://www.radiologie-bayreuth.de/informe-test/",
+  "https://www.radiologie-bayreuth.de/leistungen-und-kompetenzen/"
+ ],
+ "node/2093558373": [
+  "https://www.mvz-campus-gifhorn.de/"
+ ],
+ "node/2126067868": [
+  "http://www.radiologie-ms.de/"
+ ],
+ "node/2228935412": [
+  "http://www.radiologische-gemeinschaftspraxis-schleswig.de"
+ ],
+ "node/2248763802": [
+  "https://www.medneo.com/standorte/mrt-koeln/"
+ ],
+ "node/2337300146": [
+  "http://roentgen-krems.at/",
+  "http://roentgen-krems.at/info-fuer-patienten/",
+  "http://roentgen-krems.at/knochendichtemessung/",
+  "http://roentgen-krems.at/roentgenuntersuchungen/information-digitales-roentgen/"
+ ],
+ "node/2392075340": [
+  "http://www.tuerad.de",
+  "https://www.tuerad.de/faqs/",
+  "https://www.tuerad.de/informationen-fuer-zuweiser/",
+  "https://www.tuerad.de/termine/terminanfrage-patienten/"
+ ],
+ "node/2454132096": [
+  "https://www.radiologie-mainz.de"
+ ],
+ "node/2459140499": [
+  "http://www.radiologie-liezen.at/"
+ ],
+ "node/2459141610": [
+  "https://www.radiologie-liezen.at/"
+ ],
+ "node/2459142726": [
+  "http://www.ibd-stampfel.at/"
+ ],
+ "node/2459142757": [
+  "https://radiologie-doerfler.at/",
+  "https://radiologie-doerfler.at/leistungen/"
+ ],
+ "node/2459146858": [
+  "https://www.radiologie-murau.at/"
+ ],
+ "node/2459147646": [
+  "http://www.pelzmann.co.at/"
+ ],
+ "node/2493092884": [
+  "https://www.diacura-radiologie.de/",
+  "https://www.diacura-radiologie.de/homepage/leistung/",
+  "https://www.diacura-radiologie.de/leistungen/",
+  "https://www.diacura-radiologie.de/leistungen/diacura-brinster-qrrz-zertifikat-prostata-vorschau/"
+ ],
+ "node/2557712726": [
+  "https://www.berlin-mrt.de",
+  "https://www.berlin-mrt.de/de/kernspin-magnetresonanztomographie-berlin-leistungen.html"
+ ],
+ "node/2574354892": [
+  "https://www.rz-speyer.de/"
+ ],
+ "node/2576271166": [
+  "https://www.nuklearmedizin-hannover.de/",
+  "https://www.nuklearmedizin-hannover.de/labor",
+  "https://www.nuklearmedizin-hannover.de/leistungsspektrum",
+  "https://www.nuklearmedizin-hannover.de/standort/stellenangebote"
+ ],
+ "node/2657992242": [
+  "https://www.diranuk.de/"
+ ],
+ "node/2725757365": [
+  "https://www.radprax.de/mvz/standorte/meschede/"
+ ],
+ "node/2820888485": [
+  "https://www.radiologie-erkelenz.de",
+  "https://radiologie-erkelenz.de/faq/",
+  "https://radiologie-erkelenz.de/leistungen/",
+  "https://radiologie-erkelenz.de/leistungen/brustdiagnostik/"
+ ],
+ "node/2820888486": [
+  "https://www.radiologie-heinsberg.de/de"
+ ],
+ "node/2882667134": [
+  "https://www.lifelink-medical.com/standorte-radiologie-darmstadt/"
+ ],
+ "node/2934006680": [
+  "https://www.rodiag.ch/"
+ ],
+ "node/2959378716": [
+  "https://www.radiologie-zentrum.de/",
+  "https://radiologie-zentrum.de/fuer-patientinnen/",
+  "https://radiologie-zentrum.de/leistungen/",
+  "https://radiologie-zentrum.de/praxis-infos/verzoegerungen-beim-befundversand/"
+ ],
+ "node/2980029719": [
+  "https://www.radiologie-team-rur.de/"
+ ],
+ "node/3010183810": [
+  "http://www.brustdiagnose.at/"
+ ],
+ "node/3021115916": [
+  "https://strahlentherapie-berlin.de",
+  "https://strahlentherapie-berlin.de/fuer-patienten/",
+  "https://strahlentherapie-berlin.de/fuer-patienten/ablauf-der-bestrahlung/",
+  "https://strahlentherapie-berlin.de/fuer-patienten/links/"
+ ],
+ "node/3027995545": [
+  "https://radiologie-kleve.de/"
+ ],
+ "node/3072881465": [
+  "http://www.radiologie-petry.de"
+ ],
+ "node/3116993525": [
+  "https://www.radiologie-sindelfingen.de/",
+  "https://www.radiologie-sindelfingen.de/home/aktuelle-informationen",
+  "https://www.radiologie-sindelfingen.de/kontakt/adresse-and-sprechstundeninforadiologie-sindelfingen-de"
+ ],
+ "node/3121667929": [
+  "http://www.roentgen-paderborn.de/"
+ ],
+ "node/3123077536": [
+  "http://www.dz-moedling.at",
+  "https://www.diagnosezentrum-moedling.at/knochendichte/"
+ ],
+ "node/3165594861": [
+  "https://radiologie-aachen.de/"
+ ],
+ "node/3197310680": [
+  "https://www.radiologie-braunschweig.com/"
+ ],
+ "node/3205936276": [
+  "https://evkb.de/"
+ ],
+ "node/3270488349": [
+  "https://zentrum-radiologie.med.uni-rostock.de/",
+  "https://imikro.med.uni-rostock.de/hygiene/informationen-fuer-patienten/mre-patienteninformation/blind-mre-patinfo",
+  "https://imikro.med.uni-rostock.de/hygiene/informationen-fuer-patienten/mre-patienteninformation/blind-mre-patinfo-arabisch",
+  "https://imikro.med.uni-rostock.de/hygiene/informationen-fuer-patienten/mre-patienteninformation/blind-mre-patinfo-deutsch"
+ ],
+ "node/3280752856": [
+  "http://www.diagnosticum-ei.de"
+ ],
+ "node/3290219572": [
+  "https://www.radiologie-reischlhof.de/",
+  "https://www.radiologie-reischlhof.de/information-sonderleistungen/",
+  "https://www.radiologie-reischlhof.de/information-bilderportal/",
+  "https://www.radiologie-reischlhof.de/information-fragen/"
+ ],
+ "node/3437766499": [
+  "https://www.dz10.at/",
+  "https://www.dz10.at/patienteninfo/",
+  "https://www.dz10.at/knochendichtemessung/"
+ ],
+ "node/3455239667": [
+  "https://www.radiologie-leoben.at/",
+  "https://www.radiologie-leoben.at/dxa-knochendichtemessung.html",
+  "https://www.radiologie-leoben.at/dxa-bodyscan.html",
+  "https://www.radiologie-leoben.at/leistungen.html"
+ ],
+ "node/3531155508": [
+  "https://www.radiologie-wiesloch.de/",
+  "https://radiologie-wiesloch.de/leistung/knochendichtemessung-zur-osteoporose-vorsorge/",
+  "https://radiologie-wiesloch.de/2025/11/10/prostata-mpmrt-jetzt-auch-fuer-kassenpatienten-in-baden-wuerttemberg/",
+  "https://radiologie-wiesloch.de/informativ/"
+ ],
+ "node/3606884101": [
+  "https://ygare.ch/"
+ ],
+ "node/3701461182": [
+  "https://www.diagnosezentrum-stadlau.at/",
+  "https://www.diagnosezentrum-stadlau.at/knochendichtemessung/"
+ ],
+ "node/3707993794": [
+  "https://www.röntgen-am-kai.at"
+ ],
+ "node/3717002856": [
+  "https://www.radiologie-grosshadern-muenchen.de/",
+  "https://radiologie-grosshadern-muenchen.de/Terminvereinbarung/IGel-Selbstzahler/Knochendichte/",
+  "https://radiologie-grosshadern-muenchen.de/Datenaustausch-Antraege/Patienten-Praxisportal/",
+  "https://radiologie-grosshadern-muenchen.de/Datenaustausch-Antraege/Patienten-Praxisportal/Antrag-Zugang/"
+ ],
+ "node/3750578126": [
+  "https://www.roentgen-bonn.de/",
+  "https://www.roentgen-bonn.de/patienteninformationen/patienteninformation-pet-ct/",
+  "https://www.roentgen-bonn.de/category/patienteninformationen/",
+  "https://www.roentgen-bonn.de/patienteninformationen/"
+ ],
+ "node/3755415130": [
+  "https://www.institut-rachinger.at/",
+  "https://www.institut-rachinger.at/home/jobangebote/jobangebot-facharzt/",
+  "https://www.institut-rachinger.at/home/jobangebote/jobangebot-medizinische-schreibkraft/",
+  "https://www.institut-rachinger.at/home/jobangebote/mit-jobangebot/"
+ ],
+ "node/3763238295": [
+  "https://www.uke.de/kliniken/kinderklinik/"
+ ],
+ "node/3763243737": [
+  "https://www.uke.de/zentren/radiologie-endoskopie/"
+ ],
+ "node/3772020879": [
+  "https://www.ruhrradiologie.de/",
+  "https://www.ruhrradiologie.de/faq",
+  "https://www.ruhrradiologie.de/leistungen/computertomographie-ct",
+  "https://www.ruhrradiologie.de/leistungen/dental-ct"
+ ],
+ "node/3772498535": [
+  "https://evidia.de/",
+  "https://evidia.de/patienteninfos/easy-radiologie",
+  "https://evidia.de/patienteninfos/easyradiology-bei-evidia",
+  "https://evidia.de/patienteninfos/glossar"
+ ],
+ "node/3790351209": [
+  "http://www.radpraxalbstadt.de"
+ ],
+ "node/3799268654": [
+  "https://www.die-radiologie.berlin/",
+  "https://www.die-radiologie.berlin/leistungsspektrum/ct-faq",
+  "https://www.die-radiologie.berlin/leistungsspektrum/igel-angebote",
+  "https://www.die-radiologie.berlin/leistungsspektrum/mrt-faq"
+ ],
+ "node/3802169681": [
+  "http://www.radiologie-metzingen-reutlingen.de"
+ ],
+ "node/3847838541": [
+  "http://www.radiologie-metzingen-reutlingen.de"
+ ],
+ "node/3868926957": [
+  "https://www.radiologie-wuerzburg.de/",
+  "https://radiologie-wuerzburg.de/leistungen/wunschleistung/",
+  "https://radiologie-wuerzburg.de/leistungen/wunschleistung/bonescreen/",
+  "https://radiologie-wuerzburg.de/leistungen/wunschleistung/mrt-vorsorge/"
+ ],
+ "node/3878798863": [
+  "https://evidia.de/standorte/evidia-mvz-radiologie-koepenick"
+ ],
+ "node/3893597457": [
+  "https://www.radiologiewaehring.at/",
+  "https://www.radiologiewaehring.at/unsere-leistungen/body-composition-dxa-body-scan/",
+  "https://www.radiologiewaehring.at/unsere-leistungen/knochendichtemessung/",
+  "https://www.radiologiewaehring.at/unsere-leistungen/"
+ ],
+ "node/3920964098": [
+  "http://www.radiologie360grad.de"
+ ],
+ "node/3972366261": [
+  "https://www.radiologie-muehlacker.de/",
+  "https://www.radiologie-muehlacker.de/patienteninfo.html",
+  "https://www.radiologie-muehlacker.de/private-leistungen.html"
+ ],
+ "node/3973784117": [
+  "http://www.radiologie-ab.de/",
+  "https://www.radiologie-ab.de/info-center/",
+  "https://www.radiologie-ab.de/patentieninformationen-zum-datenschutz/"
+ ],
+ "node/3978250421": [
+  "https://www.rosenklinik.ch/"
+ ],
+ "node/3990603985": [
+  "https://www.dzb.at/"
+ ],
+ "node/4000414569": [
+  "http://www.radiologie-gelnhausen.de/"
+ ],
+ "node/4004213512": [
+  "http://www.radiologie-karlsruhe.de/",
+  "https://www.radiologie-karlsruhe.de/knochendichtemessung/",
+  "https://www.radiologie-karlsruhe.de/patientenvorbereitung/",
+  "https://www.radiologie-karlsruhe.de/stellenangebote/"
+ ],
+ "node/4026614208": [
+  "https://www.radiologische-allianz.de/praxen/speersort-8-zentrum/"
+ ],
+ "node/4046252489": [
+  "https://www.radiologische-praxis-wetzlar.de/standorte/hauptsitz_hausertor_wetzlar.htm"
+ ],
+ "node/4111933902": [
+  "https://www.radiologie-muenchen-ost.de/",
+  "https://www.radiologie-muenchen-ost.de/leistungsspektrum/osteoporose-diagnose/",
+  "https://www.radiologie-muenchen-ost.de/patienteninformation-zum-datenschutz/",
+  "https://www.radiologie-muenchen-ost.de/leistungsspektrum/"
+ ],
+ "node/4126845314": [
+  "https://radiologie-frohnau.de/"
+ ],
+ "node/4134206858": [
+  "http://www.diagnostik-berlin.de/",
+  "https://www.diagnostik-berlin.de/leistungen/igel-leistungen/",
+  "https://www.diagnostik-berlin.de/leistungen/osteoporose-vorsorge/",
+  "https://www.diagnostik-berlin.de/leistungen/"
+ ],
+ "node/4134320892": [
+  "https://radiologie-kudamm.de/",
+  "https://radiologie-kudamm.de/digitale_mammographie/knochendichtemessung-radiologie-berlin/",
+  "https://radiologie-kudamm.de/knochendichtemessung/",
+  "https://radiologie-kudamm.de/leistungen/"
+ ],
+ "node/4168200194": [
+  "https://www.radiologische-allianz.de/",
+  "https://www.radiologische-allianz.de/methoden/knochendichte"
+ ],
+ "node/4206981946": [
+  "http://www.diagnostikum.at/"
+ ],
+ "node/4214031543": [
+  "https://www.medicum.at/",
+  "https://www.medicum.at/alle-leistungen/",
+  "https://www.medicum.at/medizinische-leistungen/",
+  "https://www.medicum.at/medizinische-leistungen/analfisteln/"
+ ],
+ "node/4223632256": [
+  "https://www.radiologie-am-schloessle.de"
+ ],
+ "node/4223632257": [
+  "https://www.radiologie-am-schloessle.de"
+ ],
+ "node/4235255789": [
+  "https://www.dzam.at/kontakt-anfahrt/"
+ ],
+ "node/4246733654": [
+  "https://radiologie-euskirchen.de/"
+ ],
+ "node/4246935035": [
+  "https://www.radiologie-muenchen.de/standorte/radiologie-kh-martha-maria/"
+ ],
+ "node/4254266200": [
+  "https://www.doringer.at/",
+  "https://www.doringer.at/leistungen/dexa",
+  "https://www.doringer.at/leistungen",
+  "https://www.doringer.at/leistungen/ct"
+ ],
+ "node/4254564312": [
+  "http://rgp-goettingen.de/",
+  "https://rgp-goettingen.de/information/",
+  "https://rgp-goettingen.de/leistungen/"
+ ],
+ "node/4255136491": [
+  "https://www.neuradia.de/"
+ ],
+ "node/4285689348": [
+  "http://www.zrd.de/",
+  "https://www.zrd.de/patienteninformationen/",
+  "https://www.zrd.de/leistungen/",
+  "https://www.zrd.de/stellenangebote/"
+ ],
+ "node/4316795764": [
+  "https://www.radiologie-beethovenplatz.de/"
+ ],
+ "node/4317892160": [
+  "http://www.mrt-dresden.com/standorte/"
+ ],
+ "node/4332080192": [
+  "https://www.radiologie-baunatal.de/",
+  "https://www.radiologie-baunatal.de/informationen/",
+  "https://www.radiologie-baunatal.de/stellenangebote-mtra-mfa/",
+  "https://www.radiologie-baunatal.de/unser-leistungsspektrum/"
+ ],
+ "node/4344317271": [
+  "https://www.radiologen-mansfelder-land.de/",
+  "https://www.radiologen-mansfelder-land.de/faq/"
+ ],
+ "node/4362007946": [
+  "https://www.riz-augsburg.de/augsburg-innenstadt/"
+ ],
+ "node/4376496706": [
+  "https://www.diranuk.de/"
+ ],
+ "node/4414289810": [
+  "https://www.radiologie-verden.de/",
+  "https://www.radiologie-verden.de/leistungen/",
+  "https://www.radiologie-verden.de/leistungen/mrt/",
+  "https://www.radiologie-verden.de/leistungen/nuklearmedizin/"
+ ],
+ "node/4417331188": [
+  "https://www.roentgenpraxis-hei.de/",
+  "https://www.roentgenpraxis-hei.de/patienteninformationen/",
+  "https://www.roentgenpraxis-hei.de/patienteninformationen/checkliste-fuer-untersuchungen/",
+  "https://www.roentgenpraxis-hei.de/patienteninformationen/datenschutz/"
+ ],
+ "node/4446606694": [
+  "https://www.roentgen-bonn.de/standorte/bonn-duisdorf"
+ ],
+ "node/4483303391": [
+  "https://www.radiologiehernals.at/",
+  "https://www.radiologiehernals.at/untersuchungen/knochendichtemessung-dexa/",
+  "https://www.radiologiehernals.at/faq/"
+ ],
+ "node/4485232338": [
+  "https://imaging.at/praterstern"
+ ],
+ "node/4497221320": [
+  "https://www.roentgenpraxis-traensberg.de/"
+ ],
+ "node/4550773296": [
+  "https://www.radiologie-siems.de/",
+  "https://radiologie-spinnerei.de/osteoporose-fruherkennung/"
+ ],
+ "node/4550838090": [
+  "https://www.radiologie-siems.de/",
+  "https://radiologie-spinnerei.de/osteoporose-fruherkennung/"
+ ],
+ "node/4562253062": [
+  "https://www.radiologie-aachen-land.de/"
+ ],
+ "node/4580927436": [
+  "https://www.radiologieteam-minden.de/"
+ ],
+ "node/4597660784": [
+  "http://www.cti-innsbruck.at/",
+  "https://www.cti-innsbruck.at/aktuelles/detail/neue-dexa-knochendictemessung-am-cti/",
+  "https://www.cti-innsbruck.at/faq/",
+  "https://www.cti-innsbruck.at/leistungen/"
+ ],
+ "node/4612109627": [
+  "https://www.rvz.de/",
+  "https://rvz.de/category/patienteninformation",
+  "https://rvz.de/kosten-fuer-gkv-selbstzahler",
+  "https://rvz.de/links-zu-relevanten-informationen-quellen-osteoporose"
+ ],
+ "node/4676158389": [
+  "https://www.radiologie-hgw.de/greifswald/"
+ ],
+ "node/4690652291": [
+  "https://www.die-radiologie.de/praxen/muenchen-nord"
+ ],
+ "node/4731238889": [
+  "https://www.radiologie-haudum.at"
+ ],
+ "node/4756805455": [
+  "https://www.radiologie-aalen-heidenheim.de/"
+ ],
+ "node/4759245077": [
+  "https://www.rbk-mvz.de/radiologie"
+ ],
+ "node/4774345722": [
+  "http://roentgenpraxis-trier.de/"
+ ],
+ "node/4829088832": [
+  "http://www.radiologie-walddoerfer.de/"
+ ],
+ "node/4845079981": [
+  "https://www.radiologie-am-ungartor.at/",
+  "https://www.radiologie-am-ungartor.at/leistungen/knochendichtemessung",
+  "https://www.radiologie-am-ungartor.at/leistungen",
+  "https://www.radiologie-am-ungartor.at/leistungen/durchleuchtung"
+ ],
+ "node/4885524840": [
+  "http://www.nuklearmedizinstadtpalais.de/"
+ ],
+ "node/4937543159": [
+  "http://www.radiologie-falkensee.de/"
+ ],
+ "node/4946607971": [
+  "https://www.radiologicum1140.wien/",
+  "https://www.radiologicum.wien/untersuchungen/knochendichtemessung-dexa-wien"
+ ],
+ "node/4964214860": [
+  "https://www.radiologie-stuttgart.de"
+ ],
+ "node/5011172173": [
+  "https://roentgen-wachaubruecke.at/",
+  "https://roentgen-wachaubruecke.at/knochendichte/"
+ ],
+ "node/5015493860": [
+  "https://www.radiologie360grad.de/"
+ ],
+ "node/5031068366": [
+  "https://radiologie-ibbenbueren.de/index.php/de/"
+ ],
+ "node/5058120671": [
+  "http://offenesmrtgoslar.de"
+ ],
+ "node/5075024309": [
+  "https://www.radiomedicum.de/"
+ ],
+ "node/5075075312": [
+  "https://www.med360grad.de",
+  "https://www.med360grad.de/leistungsangebot/orthopaedie/leistungen/knochendichtemessung-osteoporose-fruehzeitig-feststellen/",
+  "https://www.med360grad.de/leistungsangebot/orthopaedie/informationen/informationen-ueber-das-knie/",
+  "https://www.med360grad.de/leistungsangebot/orthopaedie/informationen/informationen-ueber-den-ellenbogen/"
+ ],
+ "node/5075096299": [
+  "https://www.med360grad.de/",
+  "https://www.med360grad.de/leistungsangebot/orthopaedie/leistungen/knochendichtemessung-osteoporose-fruehzeitig-feststellen/",
+  "https://www.med360grad.de/leistungsangebot/orthopaedie/informationen/informationen-ueber-das-knie/",
+  "https://www.med360grad.de/leistungsangebot/orthopaedie/informationen/informationen-ueber-den-ellenbogen/"
+ ],
+ "node/5104607014": [
+  "https://www.radiologiezentrum.com/"
+ ],
+ "node/5133542709": [
+  "https://fuerstenfeldbruck.die-radiologie.de/"
+ ],
+ "node/5154962452": [
+  "http://www.irad-ka.de",
+  "https://www.irad-ka.de/unsere-leistungen/knochendichtemessung-dxa/",
+  "https://www.irad-ka.de/patienteninformationen-downloads/",
+  "https://www.irad-ka.de/category/stellenangebote/"
+ ],
+ "node/5158679621": [
+  "https://www.radiologen-am-schillerplatz.de/%C3%A4rzteteam/"
+ ],
+ "node/5173588093": [
+  "https://www.radiologie-muenchen.de/standorte/radiologie-unterschleissheim/"
+ ],
+ "node/5212138365": [
+  "https://www.alta-klinik.de",
+  "https://www.alta-klinik.de/kontakt/datenschutz/patienteninformation-zur-datenverarbeitung/",
+  "https://www.alta-klinik.de/patienteninformation-zur-datenverarbeitung-in-der-alta-klinik/",
+  "https://www.alta-klinik.de/kontakt/kosten/"
+ ],
+ "node/5225049465": [
+  "https://www.medneo.com/de/berlin/zentrum/mrt-berlin/"
+ ],
+ "node/5225120456": [
+  "https://www.medneo.com/de/zuerich/"
+ ],
+ "node/5228618307": [
+  "https://beyond-imaging.com/standorte/beyond-imaging-frankfurt-am-main/"
+ ],
+ "node/5228644473": [
+  "https://www.medneo.com/de/nuernberg/zentrum/nuernberg/"
+ ],
+ "node/5255571326": [
+  "https://www.rvz.de/",
+  "https://rvz.de/category/patienteninformation",
+  "https://rvz.de/kosten-fuer-gkv-selbstzahler",
+  "https://rvz.de/links-zu-relevanten-informationen-quellen-osteoporose"
+ ],
+ "node/5255649654": [
+  "https://www.rvz.de/",
+  "https://rvz.de/category/patienteninformation",
+  "https://rvz.de/kosten-fuer-gkv-selbstzahler",
+  "https://rvz.de/links-zu-relevanten-informationen-quellen-osteoporose"
+ ],
+ "node/5268141021": [
+  "https://rzm-wuerzburg.de/",
+  "http://www.rzm-wuerzburg.de/website/info"
+ ],
+ "node/5297470707": [
+  "https://rzm.de/",
+  "https://rzm.de/kardio-ct-kostenuebernahme/",
+  "https://rzm.de/knochendichtemessung-muenchen/",
+  "https://rzm.de/knochendichtemessung-zur-vorsorge/"
+ ],
+ "node/5297470709": [
+  "https://rzm.de/",
+  "https://rzm.de/kardio-ct-kostenuebernahme/",
+  "https://rzm.de/knochendichtemessung-muenchen/",
+  "https://rzm.de/knochendichtemessung-zur-vorsorge/"
+ ],
+ "node/5304601350": [
+  "https://www.radiologie-wetterau.de/butzbach.html"
+ ],
+ "node/5422047074": [
+  "https://www.radiologie-kuhn.de",
+  "https://www.radiologie-kuhn.de/leistungen/untersuchungen/computertomographie-ct/ct-informationen-und-ablauf/",
+  "https://www.radiologie-kuhn.de/leistungen/untersuchungen/magnetresonanztomographie-mrt/mrt-informationen-und-ablauf/",
+  "https://www.radiologie-kuhn.de/leistungen/untersuchungen/nuklearmedizin/informationen/"
+ ],
+ "node/5422076329": [
+  "https://www.radiologie-oldenburg.de/",
+  "https://www.radiologie-oldenburg.de/wissen-macht-mut-brustkrebsinformationstag-fuer-betroffene-angehoerige-und-interessierte/"
+ ],
+ "node/5496035850": [
+  "https://flon.ch/fr/locataires/cat/1/subcat/1/imagerie-du-flon/83/"
+ ],
+ "node/5611691398": [
+  "https://www.radiologie-heiligenstadt.de/standorte/goettingen.html"
+ ],
+ "node/5651139508": [
+  "https://radiologie-fulda.de/",
+  "https://radiologie-fulda.de/patienteninformation-radiologie-fulda/",
+  "https://radiologie-fulda.de/leistungen-radiologie-fulda-mrt-ct-roentgen-nuklearmedizin/",
+  "https://radiologie-fulda.de/leistungen-radiologie-fulda-mrt-ct-roentgen-nuklearmedizin/lungenkrebs-frueherkennung/"
+ ],
+ "node/5769052961": [
+  "https://www.roentgeninstitut.de/kaiserswerther"
+ ],
+ "node/5806856070": [
+  "https://radiologie-freital-dippoldiswalde.de/",
+  "https://radiologie-freital-dippoldiswalde.de/werte-patientinnen-und-patienten-werte-aerzte/",
+  "https://radiologie-freital-dippoldiswalde.de/aktuelle-information/",
+  "https://radiologie-freital-dippoldiswalde.de/corona-information-dezember-2021/"
+ ],
+ "node/5807037465": [
+  "https://xray-radiologie.ch"
+ ],
+ "node/5830625323": [
+  "https://www.x-care.de/standorte/trier-ab-2021/"
+ ],
+ "node/5851182291": [
+  "https://www.radiologie-coesfeld.de/",
+  "https://www.radiologie-coesfeld.de/selbstzahler/knochendichtemessung/",
+  "https://www.radiologie-coesfeld.de/leistungen/",
+  "https://www.radiologie-coesfeld.de/leistungen/computertomographie/"
+ ],
+ "node/5861519702": [
+  "https://www.diranuk.de/kontakt/bad-salzuflen-radiologie-hoffmannstrasse.html"
+ ],
+ "node/5872879185": [
+  "http://www.medizin-1.de"
+ ],
+ "node/5936558726": [
+  "https://www.gesundheitskasse.at/cdscontent/?contentid=10007.836354&portal=oegkwportal"
+ ],
+ "node/5941051777": [
+  "http://radiologie-trier-ehrang.de/"
+ ],
+ "node/5988938486": [
+  "https://www.die-radiologie.de/radiologie-schwabing/"
+ ],
+ "node/5988981315": [
+  "https://www.die-radiologie.de/radiologie-arabellapark"
+ ],
+ "node/5988996469": [
+  "https://www.die-radiologie.de"
+ ],
+ "node/5989049479": [
+  "https://www.die-radiologie.de/radiologie-bogenhausen/"
+ ],
+ "node/6022734196": [
+  "https://www.mrtprivat.at/",
+  "https://mrtprivat.at/patienteninformation/",
+  "https://mrtprivat.at/patienteninformation/mrt-technologie/"
+ ],
+ "node/6030822796": [
+  "http://schludermann.at"
+ ],
+ "node/6032270573": [
+  "https://www.radiologie-darmstadt.de/standorte/eschollbruecker-strasse"
+ ],
+ "node/6056693666": [
+  "http://www.mrt-dresden.com/standorte/"
+ ],
+ "node/6059851036": [
+  "https://www.mr-ct-karner.at/",
+  "https://www.mr-ct-karner.at/untersuchungen/knochendichtemessung/"
+ ],
+ "node/6071598400": [
+  "https://www.radiologie-waidhofen.at/kontakt/"
+ ],
+ "node/6084207562": [
+  "https://sonoring.de/partner-sonotheken/dormed-stuttgart/sonothek-stuttgart/"
+ ],
+ "node/6106642135": [
+  "https://www.radiologie-im-kronprinzenbau.de/",
+  "https://radiologie-im-kronprinzenbau.de/faq",
+  "https://radiologie-im-kronprinzenbau.de/leistungen",
+  "https://radiologie-im-kronprinzenbau.de/stellenangebote"
+ ],
+ "node/6137509372": [
+  "https://radiologie-itzehoe.de/",
+  "https://www.radiologie-itzehoe.de/category/patienten/",
+  "https://www.radiologie-itzehoe.de/patienten/anfahrt-lage/",
+  "https://www.radiologie-itzehoe.de/patienten/bildanforderung/"
+ ],
+ "node/6137559930": [
+  "http://www.radiologen-luebeck.de/",
+  "https://www.radiologen-luebeck.de/common/info/cookies",
+  "https://www.radiologen-luebeck.de/common/info/datenschutzerklaerung",
+  "https://www.radiologen-luebeck.de/common/info/impressum.html"
+ ],
+ "node/6172680479": [
+  "https://www.roentgenpraxis-potsdam.de/",
+  "https://www.roentgenpraxis-potsdam.de/leistungen/knochendichtemessung/",
+  "https://www.roentgenpraxis-potsdam.de/faq/",
+  "https://www.roentgenpraxis-potsdam.de/leistungen/"
+ ],
+ "node/6240128655": [
+  "https://radiologie-nuklearmedizin-adickesallee.de/",
+  "https://www.radiologie-nuklearmedizin-adickesallee.de/leistungen/arthrographie-hueftregion-schulter",
+  "https://www.radiologie-nuklearmedizin-adickesallee.de/leistungen/biopsie-weibliche-brust",
+  "https://www.radiologie-nuklearmedizin-adickesallee.de/leistungen/ct"
+ ],
+ "node/6241249421": [
+  "https://www.csrichter.de"
+ ],
+ "node/6307829128": [
+  "https://www.radiologie-bs.de",
+  "https://radiologie-bs.de/knochendichtemessung-braunschweig"
+ ],
+ "node/6310537842": [
+  "https://www.h-och.ch/radiologie-nuklearmedizin/",
+  "https://www.h-och.ch/radiologie-nuklearmedizin/leistungsangebot/3-d-labor/",
+  "https://www.h-och.ch/radiologie-nuklearmedizin/leistungsangebot/",
+  "https://www.h-och.ch/radiologie-nuklearmedizin/leistungsangebot/computertomographie-ct/"
+ ],
+ "node/6360374671": [
+  "https://www.radiologie-sudenburg.de/standort/radiologie-nuklearmedizin-sudenburg"
+ ],
+ "node/6365503276": [
+  "https://www.radiologie-buehl.de/kontakt/roentgeninstitut-buehl.html"
+ ],
+ "node/6375898013": [
+  "https://neurozentrum-biberach.de/",
+  "https://neurozentrum-biberach.de/Leistungen/"
+ ],
+ "node/6375941016": [
+  "https://www.radnuc.de/"
+ ],
+ "node/6384827435": [
+  "https://www.emsa-singen.de",
+  "https://www.emsa-singen.de/leistungsspektrum/"
+ ],
+ "node/6395624435": [
+  "https://www.rodiag.ch/"
+ ],
+ "node/6395890788": [
+  "https://radiologie-city-plaza.de/",
+  "https://radiologie-city-plaza.de/leistungen/osteodensitometrie-in-stuttgart/",
+  "https://radiologie-city-plaza.de/willkommen/patienteninformation-zum-datenschutz/",
+  "https://radiologie-city-plaza.de/willkommen/radiologiecityplaza_stuttgart_patienteninformation_zum_datenschutz/"
+ ],
+ "node/6418916158": [
+  "https://www.radiologiepraxis-potsdam.de/",
+  "https://www.radiologiepraxis-potsdam.de/leistungen.html"
+ ],
+ "node/6420767792": [
+  "https://www.berlin-roentgen.de/"
+ ],
+ "node/6424020077": [
+  "https://www.ihre-radiologen.de/",
+  "https://www.ihre-radiologen.de/diagnostik/knochendichtemessung"
+ ],
+ "node/6427345506": [
+  "https://www.roentgen-mirabell.at/",
+  "https://www.roentgen-mirabell.at/patienteninformation",
+  "https://www.roentgen-mirabell.at/faq-fragen",
+  "https://www.roentgen-mirabell.at/information"
+ ],
+ "node/6446303684": [
+  "https://www.radiologie-koeln-nord.de/"
+ ],
+ "node/6583585959": [
+  "https://www.radiologie360grad.de/standorte/praxis/praxis-am-st-martinus-krankenhaus-langenfeld/"
+ ],
+ "node/6621992069": [
+  "https://roentgen.graz.at"
+ ],
+ "node/6621992070": [
+  "https://roentgen.graz.at"
+ ],
+ "node/6634612148": [
+  "https://radiologie-muenchen-suedwest.de/",
+  "https://radiologie-muenchen-suedwest.de/knochendichtemessung-dxa-in-muenchen/",
+  "https://radiologie-muenchen-suedwest.de/informationen-zur-kontrastmittelgabe/",
+  "https://radiologie-muenchen-suedwest.de/leistungen/"
+ ],
+ "node/6642821610": [
+  "https://www.resch-radiologie.at/index.php/kontakt"
+ ],
+ "node/6670137691": [
+  "https://asb-radiologie-wilkau.de/",
+  "http://asb-radiologie-wilkau.de/Patienteninformationen",
+  "http://asb-radiologie-wilkau.de/Terminanfrage_Patienten"
+ ],
+ "node/6688386865": [
+  "https://www.rheinische-radiologie.koeln/"
+ ],
+ "node/6745561453": [
+  "https://www.conradia.de/radiologie-muenchen-schwabing/"
+ ],
+ "node/6753278535": [
+  "https://www.rad-diak.de"
+ ],
+ "node/6771143174": [
+  "http://www.rad-nuk-bn.de",
+  "https://www.radiologie-nuklearmedizin-bonn.de/leistungen/dexa",
+  "https://www.radiologie-nuklearmedizin-bonn.de/leistungen",
+  "https://www.radiologie-nuklearmedizin-bonn.de/leistungen/biopsie-brust"
+ ],
+ "node/6771168367": [
+  "https://www.radiologie-nuklearmedizin-bonn.de/",
+  "https://www.radiologie-nuklearmedizin-bonn.de/leistungen/dexa",
+  "https://www.radiologie-nuklearmedizin-bonn.de/leistungen",
+  "https://www.radiologie-nuklearmedizin-bonn.de/leistungen/biopsie-brust"
+ ],
+ "node/6895288725": [
+  "https://www.idr-freiburg.de"
+ ],
+ "node/6899008888": [
+  "https://www.med360grad.de",
+  "https://www.med360grad.de/leistungsangebot/orthopaedie/leistungen/knochendichtemessung-osteoporose-fruehzeitig-feststellen/",
+  "https://www.med360grad.de/leistungsangebot/orthopaedie/informationen/informationen-ueber-das-knie/",
+  "https://www.med360grad.de/leistungsangebot/orthopaedie/informationen/informationen-ueber-den-ellenbogen/"
+ ],
+ "node/6915181745": [
+  "https://www.radiologie-langen.de/",
+  "https://www.radiologie-langen.de/faq",
+  "https://www.radiologie-langen.de/stellenangebote"
+ ],
+ "node/6946138269": [
+  "https://radiologie-wattenscheid.de"
+ ],
+ "node/6957954787": [
+  "https://www.radiologie-nuerbanum.de",
+  "https://www.radiologie-nuerbanum.de/patienteninformationen/patienteninformation/",
+  "https://www.radiologie-nuerbanum.de/patienteninformationen/",
+  "https://www.radiologie-nuerbanum.de/patienteninformationen/aufklaerungsbogen_kernspintomographie/"
+ ],
+ "node/6985073706": [
+  "https://www.rzas.de/",
+  "https://www.rzas.de/leistungen"
+ ],
+ "node/6991105222": [
+  "https://www.orthopaediemuehlenkamp.de"
+ ],
+ "node/7011783959": [
+  "https://radiologiehoheluft.de",
+  "https://radiologiehoheluft.de/service/patientenaufklaerung/"
+ ],
+ "node/7023833022": [
+  "https://www.radiologin.at/"
+ ],
+ "node/7034670405": [
+  "https://kernspinzentrum-eppendorf.de/",
+  "https://kernspinzentrum-eppendorf.de/ct-leistungen/abdomen-ct/",
+  "https://kernspinzentrum-eppendorf.de/ct-leistungen/ct-gesteuerte-schmerztherapie-prt/",
+  "https://kernspinzentrum-eppendorf.de/ct-leistungen/thorax-ct/"
+ ],
+ "node/7042436993": [
+  "https://riz-ed.de/",
+  "http://www.riz-ed.de/termine_und_information.html"
+ ],
+ "node/7103303847": [
+  "https://imaging.at/urania"
+ ],
+ "node/7103303848": [
+  "https://imaging.at/bellaria"
+ ],
+ "node/7108135150": [
+  "https://www.radiologiezentrum-bremen.de",
+  "https://radiologie-zentrum-bremen.de/leistungen/knochendichtemessung/",
+  "https://radiologie-zentrum-bremen.de/leistungen/",
+  "https://radiologie-zentrum-bremen.de/leistungen/computertomographie-ct/"
+ ],
+ "node/7108168618": [
+  "https://www.radiologie-in-bremen.de",
+  "https://radiologie-zentrum-bremen.de/leistungen/knochendichtemessung/",
+  "https://radiologie-zentrum-bremen.de/leistungen/",
+  "https://radiologie-zentrum-bremen.de/leistungen/computertomographie-ct/"
+ ],
+ "node/7108174930": [
+  "https://www.radiologie-in-bremen.de/",
+  "https://radiologie-zentrum-bremen.de/leistungen/knochendichtemessung/",
+  "https://radiologie-zentrum-bremen.de/leistungen/",
+  "https://radiologie-zentrum-bremen.de/leistungen/computertomographie-ct/"
+ ],
+ "node/7125083885": [
+  "https://www.visiorad.de/",
+  "https://www.visiorad.de/karriere-katheterlabor",
+  "https://www.visiorad.de/leistungen",
+  "https://www.visiorad.de/patienten"
+ ],
+ "node/7231362212": [
+  "https://www.radiologie-regensburg.de/Standorte/Mallersdorf"
+ ],
+ "node/7251631288": [
+  "https://mrt-kompetenzzentrum.de/"
+ ],
+ "node/7273393206": [
+  "https://www.radiologie-feldkirchen.at/"
+ ],
+ "node/7405728583": [
+  "https://rad-nuk-freiburg.de/"
+ ],
+ "node/7405800253": [
+  "https://www.radiologie-zollhof.de/",
+  "https://radiologie-zollhof.de/stellenangebote/"
+ ],
+ "node/7412564589": [
+  "https://praxis-radiologie-dresden.de",
+  "https://praxis-radiologie-dresden.de/leistungen/",
+  "https://praxis-radiologie-dresden.de/patientenportal/"
+ ],
+ "node/7450476649": [
+  "https://www.rrn.de/",
+  "https://www.rrn.de/kopie-von-leistungen",
+  "https://www.rrn.de/leistungen"
+ ],
+ "node/7454377431": [
+  "https://www.praxis-im-koelntriangle.de",
+  "https://praxis-im-koelntriangle.de/abrechnung/selbstzahler/",
+  "https://praxis-im-koelntriangle.de/kontakt/patientendaten-hochladen/",
+  "https://praxis-im-koelntriangle.de/leitsymptome/leistungsminderung/"
+ ],
+ "node/7467420720": [
+  "https://www.radiologiezentrum.com/"
+ ],
+ "node/7467420721": [
+  "https://www.radiologiezentrum.com/"
+ ],
+ "node/7467959401": [
+  "https://www.radiologiezentrum.com/"
+ ],
+ "node/7475991421": [
+  "https://www.radiomed-praxis.de/",
+  "https://www.radiomed-praxis.de/info-center/healthdataspace-fuer-patienten",
+  "https://www.radiomed-praxis.de/leistungen/knochendichtemessung",
+  "https://www.radiomed-praxis.de/info-center"
+ ],
+ "node/7487331747": [
+  "https://www.radiologie-buchberger.at/"
+ ],
+ "node/7572828517": [
+  "https://radiologie-prohlis.de"
+ ],
+ "node/7617515579": [
+  "https://radiologie-mutlangen.de"
+ ],
+ "node/7626907390": [
+  "https://www.argus-feuersee.de/"
+ ],
+ "node/7653477376": [
+  "https://www.radiologie-ab.de",
+  "https://www.radiologie-ab.de/info-center/",
+  "https://www.radiologie-ab.de/patentieninformationen-zum-datenschutz/"
+ ],
+ "node/7680987945": [
+  "https://www.radiologie-wilmersdorf.de",
+  "https://www.radiologie-wilmersdorf.de/category/leistungen/",
+  "https://www.radiologie-wilmersdorf.de/jobangebot/",
+  "https://www.radiologie-wilmersdorf.de/leistungen/computertomographie-ct-inkl-prt/"
+ ],
+ "node/7710864681": [
+  "https://www.mein-dok.at/#kontakt"
+ ],
+ "node/7756759995": [
+  "https://www.roentgen.cc"
+ ],
+ "node/7800679510": [
+  "https://www.radiag.de/",
+  "https://www.radiag.de/stellenangebote"
+ ],
+ "node/7815009334": [
+  "https://www.radiologie-im-turm-cottbus.de/"
+ ],
+ "node/7897050471": [
+  "https://www.radiomedicum.de"
+ ],
+ "node/7937344518": [
+  "https://www.brunnhof.ch"
+ ],
+ "node/8034830701": [
+  "https://www.radiologie-posthof.ch/"
+ ],
+ "node/8062220277": [
+  "https://www.schilddruese-tirol.at/"
+ ],
+ "node/8075165778": [
+  "https://www.rznh.de",
+  "https://www.rznh.de/das-radiologie-zentrum-nordharz-informiert-sich-vor-niedersaechsischer-landtagswahl/",
+  "https://www.rznh.de/glossareintrag/osteoporose/",
+  "https://www.rznh.de/karriere/stellenangebot/auszubildende-zu-medizinischen-fachangestellten-m-w-d/"
+ ],
+ "node/8098723928": [
+  "https://www.hausarztpraxis-weise-göhlert.de"
+ ],
+ "node/8154907025": [
+  "https://www.radiologie-augsburg.de",
+  "https://www.radiologie-augsburg.de/job/datenschutzinformationen-zu-bewerbungen/"
+ ],
+ "node/8200075301": [
+  "https://www.radiologie-erkelenz.de/",
+  "https://radiologie-erkelenz.de/faq/",
+  "https://radiologie-erkelenz.de/leistungen/",
+  "https://radiologie-erkelenz.de/leistungen/brustdiagnostik/"
+ ],
+ "node/8206876376": [
+  "https://kernspinzentrum-hamburg-nordwest.de/",
+  "https://kernspinzentrum-hamburg-nordwest.de/ct-leistungen/abdomen-ct/",
+  "https://kernspinzentrum-hamburg-nordwest.de/ct-leistungen/ct-gesteuerte-schmerztherapie-prt/",
+  "https://kernspinzentrum-hamburg-nordwest.de/ct-leistungen/thorax-ct/"
+ ],
+ "node/8212501658": [
+  "https://www.radiologische-allianz.de/termin-vereinbaren"
+ ],
+ "node/8222212629": [
+  "https://www.radiologie-am-berliner-platz.de",
+  "https://radiologie-am-berliner-platz.de/stellenangebote/"
+ ],
+ "node/8257437148": [
+  "https://www.radiologie-pforzheim.de/",
+  "https://www.radiologie-pforzheim.de/leistungen/osteodensitometrie",
+  "https://www.radiologie-pforzheim.de/leistungen",
+  "https://www.radiologie-pforzheim.de/leistungen/computertomografie"
+ ],
+ "node/8257529764": [
+  "https://www.conradia-berlin.de/"
+ ],
+ "node/8264511445": [
+  "https://www.medneo.com/de/berlinc/zentrum/berlin-charlottenburg/"
+ ],
+ "node/8267313280": [
+  "https://www.semperstrasse29.at"
+ ],
+ "node/8296137168": [
+  "https://www.riz-augsburg.de/"
+ ],
+ "node/8312550211": [
+  "https://www.asklepios.com/hamburg/nord/heidberg/experten/radiologie-neuroradiologie/"
+ ],
+ "node/8315074745": [
+  "https://www.radiologie-gge.de/greiz"
+ ],
+ "node/8324056410": [
+  "https://medin-bielbienne.ch"
+ ],
+ "node/8336041660": [
+  "https://www.mrtopen.at"
+ ],
+ "node/8336041661": [
+  "https://www.mrtopen.at"
+ ],
+ "node/8343640021": [
+  "https://www.snri.ch/",
+  "https://www.snri.swiss/fuer-patienten/",
+  "https://www.snri.swiss/patientenzuweisung-anmeldung/",
+  "https://www.snri.swiss/patientenzuweisung-anmeldung/online-zuweisung/"
+ ],
+ "node/8355450081": [
+  "https://www.mrt-berlin.com/"
+ ],
+ "node/8449710979": [
+  "https://www.focus-diagnostik.at"
+ ],
+ "node/8490103629": [
+  "https://www.radiologie-sudenburg.de/standort/radiologie-altstadtquartier"
+ ],
+ "node/8500693276": [
+  "https://www.conradia.de/radiologie-muenchen-perlach/"
+ ],
+ "node/8516220516": [
+  "https://www.radiologie-wilmersdorf.de/",
+  "https://www.radiologie-wilmersdorf.de/category/leistungen/",
+  "https://www.radiologie-wilmersdorf.de/jobangebot/",
+  "https://www.radiologie-wilmersdorf.de/leistungen/computertomographie-ct-inkl-prt/"
+ ],
+ "node/8553402687": [
+  "https://das-radiologie-team.de/praxis_lange_strasse_14_in_offenburg/"
+ ],
+ "node/8578788943": [
+  "https://www.conradia.de/radiologie-dresden-strehlen/"
+ ],
+ "node/8578788945": [
+  "https://www.conradia-dresden.de/"
+ ],
+ "node/8637666348": [
+  "https://fokus-radiologie.de/"
+ ],
+ "node/8660604492": [
+  "https://mvzboerde.de",
+  "https://mvzboerde.de/digitale-angebote/",
+  "https://mvzboerde.de/kardiologie/organisatorische-hinweise-fuer-neupatienten/"
+ ],
+ "node/8666247257": [
+  "https://www.roentgeninstitut-mechernich.de",
+  "https://www.roentgeninstitut-mechernich.de/leistungsspektrum.html",
+  "https://www.roentgeninstitut-mechernich.de/leistungsspektrum/nuklearmedizin-szintigraphie.html",
+  "https://www.roentgeninstitut-mechernich.de/leistungsspektrum/onkologie.html"
+ ],
+ "node/8691420385": [
+  "https://www.strahlenzentrum-hamburg.de",
+  "https://www.strahlenzentrum-hamburg.de/faq",
+  "https://www.strahlenzentrum-hamburg.de/tag-der-information"
+ ],
+ "node/8694108357": [
+  "https://radiologie-dorsten.com"
+ ],
+ "node/8699652289": [
+  "https://www.radiologie-nu.de/",
+  "https://www.radiologie-nu.de/ki-im-mrt-schnellere-untersuchung-fuer-platzangst-patientinnen/medicalhospitalneurologistandneurosurgeontalkusecomputeranalysepatient/",
+  "https://www.radiologie-nu.de/neu-prostata-mrt-kostenfrei-fuer-kassenpatienten-im-rahmen-des-selektivvertrags/",
+  "https://www.radiologie-nu.de/neu-prostata-mrt-kostenfrei-fuer-kassenpatienten-im-rahmen-des-selektivvertrags/malehealthcheckupwithdoctordoctorsconsultaboutdiagnosisof/"
+ ],
+ "node/8707736382": [
+  "https://mvz-radnet-care.de"
+ ],
+ "node/8732093328": [
+  "https://www.radiologie-aachen-land.de/"
+ ],
+ "node/8733904883": [
+  "https://www.radiologie-bruehl.de/kontakt/standort-huerth.html"
+ ],
+ "node/8779301442": [
+  "https://www.radiologie-wuerzburg.de",
+  "https://radiologie-wuerzburg.de/leistungen/wunschleistung/",
+  "https://radiologie-wuerzburg.de/leistungen/wunschleistung/bonescreen/",
+  "https://radiologie-wuerzburg.de/leistungen/wunschleistung/mrt-vorsorge/"
+ ],
+ "node/8821590150": [
+  "https://www.radiologie-wertheim-hardheim.de/",
+  "https://www.radiologie-wertheim-hardheim.de/patienteninformationen.html",
+  "https://www.radiologie-wertheim-hardheim.de/stellenangebote.html"
+ ],
+ "node/8831620552": [
+  "https://ev-krankenhaus.de/medizin/partner/facharztzentrum.html"
+ ],
+ "node/8893872891": [
+  "https://www.radiologie-am-theater.de"
+ ],
+ "node/8897822956": [
+  "https://radiologie-rhein-neckar.de",
+  "https://radiologie-rhein-neckar.de/leistungen.html"
+ ],
+ "node/8919530597": [
+  "https://radiologie-salzstrasse.de",
+  "https://radiologie-salzstrasse.de/digitale-patientenpfade/",
+  "https://radiologie-salzstrasse.de/info-termine/",
+  "https://radiologie-salzstrasse.de/krankenkassen-uebernehmen-kosten-fuerprostata-mrt-untersuchung/"
+ ],
+ "node/8926478493": [
+  "https://germering.die-radiologie.de/"
+ ],
+ "node/8936948323": [
+  "https://radiologie-wilhelm23.de/",
+  "https://radiologie-wilhelm23.de/leistungsspektrum/"
+ ],
+ "node/8950937029": [
+  "https://www.meinradiologe.at"
+ ],
+ "node/9024766924": [
+  "https://www.radiologie-oberland.de/",
+  "https://www.radiologie-oberland.de/aktuelle-stellenangebote.html",
+  "https://www.radiologie-oberland.de/faq.html",
+  "https://www.radiologie-oberland.de/knochendichtemessung.html"
+ ],
+ "node/9098733762": [
+  "https://www.med360grad.de/radiologie-duesseldorf-st-martinus/"
+ ],
+ "node/9107604916": [
+  "https://www.dr-brueckner.com/"
+ ],
+ "node/9123268064": [
+  "https://www.vincentinum-diagnostik.de/"
+ ],
+ "node/9163206257": [
+  "https://anzw.de",
+  "https://anzw.de/leistungsspektrum/schilddruesenlabor/",
+  "https://anzw.de/leistungsspektrum/",
+  "https://anzw.de/leistungsspektrum/andere-verfahren/"
+ ],
+ "node/9164039596": [
+  "https://nexmed.de",
+  "https://nexmed.de/fuer-patienten/",
+  "https://nexmed.de/fuer-patienten/haeufige-fragen/",
+  "https://nexmed.de/fuer-patienten/termin-buchen/"
+ ],
+ "node/9164792038": [
+  "https://www.radiologie-viersen.de/"
+ ],
+ "node/9167543438": [
+  "http://www.roentgenpraxis-bergheim.de/"
+ ],
+ "node/9179770358": [
+  "https://www.rodiag.ch/default.asp?langid=de&siteid=1&id=1011000"
+ ],
+ "node/9207259008": [
+  "https://mvz-radnet-care.de/"
+ ],
+ "node/9241339833": [
+  "https://www.radiologie-augsburg.de/",
+  "https://www.radiologie-augsburg.de/job/datenschutzinformationen-zu-bewerbungen/"
+ ],
+ "node/9265417496": [
+  "https://www.poliklinik-chemnitz.de/aerzte/radiologie/dr-med-jan-eichhorst.html"
+ ],
+ "node/9274484051": [
+  "https://www.radiologische-allianz.de/praxen/schaeferkampsallee-5-7/"
+ ],
+ "node/9277697432": [
+  "https://www.roentgen-freudenstadt.de/"
+ ],
+ "node/9283880392": [
+  "https://www.bg-kliniken.de/gesundheitszentrum-ukb/poliklinik/"
+ ],
+ "node/9301909038": [
+  "https://www.roentgenpraxis-chemnitz.de"
+ ],
+ "node/9328356206": [
+  "https://www.zmed.at"
+ ],
+ "node/9396889872": [
+  "https://mz-freising.de"
+ ],
+ "node/9398070032": [
+  "https://www.do-ra.de/",
+  "https://www.do-ra.de/leistungen/knochendichtemessung-dxa/",
+  "https://www.do-ra.de/knochendichtemessung-osteodensitometrie/",
+  "https://www.do-ra.de/leistungen/igel-leistung/"
+ ],
+ "node/9407334460": [
+  "https://www.med360grad.de/radiologie-koeln-neumarkt/"
+ ],
+ "node/9556720125": [
+  "https://www.roentgen-berlin.de/steglitz/"
+ ],
+ "node/9573063245": [
+  "http://www.praxis-kropp.net/index.html"
+ ],
+ "node/9587997326": [
+  "https://www.diagnostikum-berlin.de/kurfuerstendamm-93/"
+ ],
+ "node/9611423948": [
+  "https://rni-rotkreuz.ch/"
+ ],
+ "node/9623025266": [
+  "http://radiologie-meerbusch.de/"
+ ],
+ "node/9643606635": [
+  "https://www.radiologie3.de/",
+  "https://www.radiologie3.de/unsere-leistungen",
+  "https://www.radiologie3.de/unsere-leistungen/diagnostik",
+  "https://www.radiologie3.de/unsere-leistungen/diagnostik/ct"
+ ],
+ "node/9695027182": [
+  "https://kernspinzentrum-hamburg-sued.de/",
+  "https://kernspinzentrum-hamburg-sued.de/ct-leistungen/abdomen-ct/",
+  "https://kernspinzentrum-hamburg-sued.de/ct-leistungen/ct-gesteuerte-schmerztherapie-prt/",
+  "https://kernspinzentrum-hamburg-sued.de/ct-leistungen/thorax-ct/"
+ ],
+ "node/9752225212": [
+  "https://www.med360grad.de/radiologie-muenchen"
+ ],
+ "node/9767931304": [
+  "https://www.zrr.ch/",
+  "https://www.zrr.ch/faq-haeufig-gestellte-fragen-radio-onkologie/",
+  "https://www.zrr.ch/leistungen/",
+  "https://www.zrr.ch/leistungen/dermatologische-roentgentherapie-roentgenreizbestrahlung/"
+ ],
+ "node/9782317212": [
+  "https://www.radiologe-fulda.de",
+  "https://www.radiologe-fulda.de/leistungen"
+ ],
+ "node/9786676756": [
+  "https://www.rodiag.ch/willkommen/standorte/jona/"
+ ],
+ "node/9825397086": [
+  "https://www.radiologie-gotha.de/",
+  "https://www.radiologie-gotha.de/faq",
+  "https://www.radiologie-gotha.de/leistungen"
+ ],
+ "node/9853573355": [
+  "https://www.roentgenpraxis-heegbarg.de"
+ ],
+ "node/9911120290": [
+  "https://www.ibd.at/",
+  "http://ibd.at/leistungen/computertomographie",
+  "http://ibd.at/leistungen/magnetresonanztomographie",
+  "http://ibd.at/leistungen/nuklearmedizin"
+ ],
+ "node/9916503544": [
+  "https://www.radprax.de/ueber-radprax/standorte/hilden/"
+ ],
+ "node/10042764235": [
+  "https://www.mrt-hannover.de/",
+  "https://www.mrt-hannover.de/offenes-mrt-fuer-angstpatienten/informationen-zur-praxis-fuer-offenes-mrt-in-hannover/",
+  "https://www.mrt-hannover.de/patienteninfos/",
+  "https://www.mrt-hannover.de/patienteninfos/ki-im-mrt/"
+ ],
+ "node/10055664911": [
+  "https://www.groupe3r.ch/centre-d'imagerie-de-martigny/"
+ ],
+ "node/10058541218": [
+  "https://mr-institut.at/",
+  "https://mr-institut.at/anmeldung-und-informationen/",
+  "https://mr-institut.at/ausstattung-und-leistungen/"
+ ],
+ "node/10058978968": [
+  "https://www.bilddiagnostik.de/",
+  "https://bilddiagnostik.de/leistungsspektrum/",
+  "https://bilddiagnostik.de/stellenangebote/radiologieassistenz-mtra/"
+ ],
+ "node/10113721161": [
+  "https://www.roentgen-bonn.de/",
+  "https://www.roentgen-bonn.de/patienteninformationen/patienteninformation-pet-ct/",
+  "https://www.roentgen-bonn.de/category/patienteninformationen/",
+  "https://www.roentgen-bonn.de/patienteninformationen/"
+ ],
+ "node/10198883020": [
+  "https://www.imamed.ch",
+  "https://www.imamed.ch/angebot/knochendichte-dexa/",
+  "https://www.imamed.ch/angebot/",
+  "https://www.imamed.ch/angebot/ct/"
+ ],
+ "node/10213741116": [
+  "https://lusatia-radiologie.de",
+  "https://lusatia-radiologie.de/fr-angstpatienten",
+  "https://lusatia-radiologie.de/leistungsspektrum",
+  "https://lusatia-radiologie.de/patientenportal"
+ ],
+ "node/10240122169": [
+  "https://evidia.de/standorte/radiologie-bochum-augusta"
+ ],
+ "node/10271684683": [
+  "https://www.roentgenneunkirchen.at/",
+  "https://www.roentgenneunkirchen.at/leistungen/knochendichtemessung/",
+  "https://www.roentgenneunkirchen.at/info-kontakt/",
+  "https://www.roentgenneunkirchen.at/leistungen/"
+ ],
+ "node/10281070986": [
+  "https://www.radiologie-nuklearmedizin-bonn.de/praxis"
+ ],
+ "node/10581679012": [
+  "http://med360grad.de",
+  "https://www.med360grad.de/leistungsangebot/orthopaedie/leistungen/knochendichtemessung-osteoporose-fruehzeitig-feststellen/",
+  "https://www.med360grad.de/leistungsangebot/orthopaedie/informationen/informationen-ueber-das-knie/",
+  "https://www.med360grad.de/leistungsangebot/orthopaedie/informationen/informationen-ueber-den-ellenbogen/"
+ ],
+ "node/10681873486": [
+  "https://www.radiologie-wilhelmshaven.de/"
+ ],
+ "node/10688156763": [
+  "https://mrt-nuernberg.de/",
+  "https://mrt-nuernberg.de/Anleitung-Patienten-CD/",
+  "https://mrt-nuernberg.de/Patientenportal-Ihre-Aufnahmen-online-zum-Abrufen/",
+  "https://mrt-nuernberg.de/Stellenangebote-Wir-suchen-fuer-unser-Team/"
+ ],
+ "node/10724124668": [
+  "https://www.radiologie-luisenplatz.de",
+  "https://www.radiologie-luisenplatz.de/privatpatienten-selbstzahler",
+  "https://www.radiologie-luisenplatz.de/Knochendichtemessung",
+  "https://www.radiologie-luisenplatz.de/osteoporose"
+ ],
+ "node/10729477350": [
+  "https://www.mz-viva.ch/"
+ ],
+ "node/10763936593": [
+  "https://radiologische-allianz.de/standorte/gross-groenau"
+ ],
+ "node/10775175825": [
+  "https://www.radiologische-allianz.de/praxen/holstenstrasse-2/"
+ ],
+ "node/10780501298": [
+  "https://www.dzh.at/",
+  "https://www.dzh.at/knochendichte"
+ ],
+ "node/10833829525": [
+  "https://www.sportorthoguenzburg.de/mrt"
+ ],
+ "node/10890366328": [
+  "https://www.kramer-dermatologie.de/dr-kramer"
+ ],
+ "node/10904964157": [
+  "https://rmc-ms.de/",
+  "https://rmc-ms.de/leistungen/dxa",
+  "https://rmc-ms.de/leistungen",
+  "https://rmc-ms.de/leistungen/ct"
+ ],
+ "node/10944236020": [
+  "https://www.kernspin-muenchenost.de/"
+ ],
+ "node/10989043131": [
+  "https://mammographie-dresden.de/?page_id=82"
+ ],
+ "node/11025726584": [
+  "https://dr-bachmann-hattingen.de"
+ ],
+ "node/11025749947": [
+  "https://dr-bachmann-hattingen.de"
+ ],
+ "node/11068503638": [
+  "https://www.marianowicz.de/",
+  "https://www.marianowicz.de/zentrum/infos-fuer-internationale-patienten/",
+  "https://www.marianowicz.de/aktuelles/meldungen/orthopaedischer-check-up-marianowicz-medizin-bringt-patienten-mit-koerper-tuev-wieder-in-die-spur.php",
+  "https://www.marianowicz.de/aktuelles/meldungen/osteoporose-vorbeugen-das-macht-unsere-knochen-stark.php"
+ ],
+ "node/11086141576": [
+  "https://www.radiologie-langenhagen.de/",
+  "https://www.radiologie-langenhagen.com/fuer-patienten/",
+  "https://www.radiologie-langenhagen.com/leistungen/",
+  "https://www.radiologie-langenhagen.com/tag/privatpatienten/"
+ ],
+ "node/11105550738": [
+  "https://www.foerde-radiologicum.de/standorte/kronshagen/"
+ ],
+ "node/11141592105": [
+  "https://www.radiologie-mannheim.de",
+  "https://www.radiologie-mannheim.de/therapie-praevention/osteoporose-frueherkennung-osteodensitometrie/",
+  "https://www.radiologie-mannheim.de/aktuelles/news-details/article/covid-19-informationen/",
+  "https://www.radiologie-mannheim.de/aktuelles/news-details/article/entspanntes-parken-fuer-rzm-patienten/"
+ ],
+ "node/11158322061": [
+  "https://imaging.at/petscan"
+ ],
+ "node/11166310394": [
+  "https://www.nuklearmedizin-suedbaden.de",
+  "https://nuklearmedizin-suedbaden.de/knochendichtemessung/",
+  "https://nuklearmedizin-suedbaden.de/stellenangebot-wir-suchen-dich-verstaerkung-fuer-unser-team-an-der-anmeldung-m-w-d/"
+ ],
+ "node/11199652495": [
+  "https://www.radiologie-wiesloch.de/",
+  "https://radiologie-wiesloch.de/leistung/knochendichtemessung-zur-osteoporose-vorsorge/",
+  "https://radiologie-wiesloch.de/2025/11/10/prostata-mpmrt-jetzt-auch-fuer-kassenpatienten-in-baden-wuerttemberg/",
+  "https://radiologie-wiesloch.de/informativ/"
+ ],
+ "node/11203747742": [
+  "https://diagnostikum.at/locations/diagnosezentrum-meidling/"
+ ],
+ "node/11209951450": [
+  "https://www.romed-mvz.de/de/strahlentherapie/standort-ebersberg.htm"
+ ],
+ "node/11299744469": [
+  "https://radiologie-mitte-berlin.de",
+  "https://radiologie-mitte-berlin.de/category/info-en/",
+  "https://radiologie-mitte-berlin.de/category/info/",
+  "https://radiologie-mitte-berlin.de/weitere-leistungen/"
+ ],
+ "node/11339661297": [
+  "https://www.dthorn.at/willkommen/"
+ ],
+ "node/11366315611": [
+  "https://www.radiologie-neuwied.de/"
+ ],
+ "node/11389635488": [
+  "https://www.drz.bayern/"
+ ],
+ "node/11399532520": [
+  "https://evidia.de/standorte/radiologie-hagen"
+ ],
+ "node/11408022665": [
+  "https://www.h15-augsburg.de",
+  "https://www.h15-augsburg.de/job/datenschutzinformationen-zu-bewerbungen-2"
+ ],
+ "node/11434275742": [
+  "https://mammadiagnostik-erfurt.de"
+ ],
+ "node/11530574775": [
+  "https://wolfgarten-radiologie.de/",
+  "https://forum-wolfgarten.de/produkt-kategorie/angebote-fuer-osteoporose-osteopenie-patientinnen/",
+  "https://forum-wolfgarten.de/produkt-kategorie/angebote-fuer-ein-gesundes-leben/",
+  "https://forum-wolfgarten.de/produkt-kategorie/angebote-fuer-frauen-unter-brustkrebstherapie/"
+ ],
+ "node/11556295715": [
+  "https://www.radiologie-wilmersdorf.de/",
+  "https://www.radiologie-wilmersdorf.de/category/leistungen/",
+  "https://www.radiologie-wilmersdorf.de/jobangebot/",
+  "https://www.radiologie-wilmersdorf.de/leistungen/computertomographie-ct-inkl-prt/"
+ ],
+ "node/11563741229": [
+  "https://www.radiologie-augsburg.de/",
+  "https://www.radiologie-augsburg.de/job/datenschutzinformationen-zu-bewerbungen/"
+ ],
+ "node/11578859965": [
+  "https://beyond-imaging.com/standorte/beyond-imaging-leipzig/?utm_campaign=profile"
+ ],
+ "node/11602471247": [
+  "https://www.radiologiefricktal.ch/",
+  "https://www.radiologiefricktal.ch/patienten/patienteninformation/",
+  "https://www.radiologiefricktal.ch/patienten/weitere-informationen/",
+  "https://www.radiologiefricktal.ch/untersuchungen/osteodensitometrie-knochendichtemessung/"
+ ],
+ "node/11602471248": [
+  "https://ris-rheinfelden.ch/",
+  "https://ris-rheinfelden.ch/angebotene-untersuchungen/",
+  "https://ris-rheinfelden.ch/auslaendische-patienten/",
+  "https://ris-rheinfelden.ch/faq/"
+ ],
+ "node/11716550381": [
+  "https://radiologie-sankt-augustin.de/"
+ ],
+ "node/11717405905": [
+  "https://strahleninstitut.de/standorte/dom-str-koeln"
+ ],
+ "node/11746020819": [
+  "https://rzm.de/",
+  "https://rzm.de/kardio-ct-kostenuebernahme/",
+  "https://rzm.de/knochendichtemessung-muenchen/",
+  "https://rzm.de/knochendichtemessung-zur-vorsorge/"
+ ],
+ "node/11772516693": [
+  "https://radiologie-praxis.com/standorte/worms"
+ ],
+ "node/11850555552": [
+  "https://imagomed-diagnostik.de/",
+  "https://imagomed-diagnostik.de/dt_team/frauke-hendrichs/hallway-the-emergency-room-and-outpatient-hospital-and-woman-receptionist-2/",
+  "https://imagomed-diagnostik.de/fuer-patienten/",
+  "https://imagomed-diagnostik.de/home/hallway-the-emergency-room-and-outpatient-hospital-and-woman-receptionist/"
+ ],
+ "node/11925110345": [
+  "https://www.dzek.de/"
+ ],
+ "node/11953907410": [
+  "https://radiologie-elmshorn.de/",
+  "https://radiologie-elmshorn.de/faq/",
+  "https://radiologie-elmshorn.de/unsere-leistungen/"
+ ],
+ "node/12025460659": [
+  "https://starnberg.die-radiologie.de"
+ ],
+ "node/12027956784": [
+  "https://www.radiologie-nuklearmedizin-roentgenpraxis-hannover.de/",
+  "https://www.radiologie-nuklearmedizin-roentgenpraxis-hannover.de/leistungen/knochendichtemessung-dexa/attachment/knochendichtemessung-dexa-2/",
+  "https://www.radiologie-nuklearmedizin-roentgenpraxis-hannover.de/leistungen/knochendichtemessung-dexa/attachment/knochendichtemessung/",
+  "https://www.radiologie-nuklearmedizin-roentgenpraxis-hannover.de/leistungen/knochendichtemessung-dexa/"
+ ],
+ "node/12061326241": [
+  "https://meliva.de/"
+ ],
+ "node/12066778323": [
+  "https://www.radiologie-starnberg-privatpraxis.de/",
+  "https://www.radiologie-starnberg-privatpraxis.de/leistungen/",
+  "https://www.radiologie-starnberg-privatpraxis.de/leistungen/kernspintomographie/"
+ ],
+ "node/12124923751": [
+  "https://www.rvz-soltau.de/",
+  "https://www.rvz-soltau.de/stellenangebote/"
+ ],
+ "node/12141677526": [
+  "https://www.uniklinikum-dresden.de/de/das-klinikum/kliniken-polikliniken-institute/rad"
+ ],
+ "node/12142282154": [
+  "https://augsburg.die-radiologie.de/praxen/toni-park"
+ ],
+ "node/12145961264": [
+  "https://radiologie-ratzeburg.de/"
+ ],
+ "node/12345905224": [
+  "https://team-radiologie.ch/die-standorte/rabag-radiologie-am-bahnhof-ag/"
+ ],
+ "node/12445996700": [
+  "https://www.diagnosticum-ingolstadt.de/",
+  "https://www.diagnosticum-ingolstadt.de/untersuchungen/individuelle-leistungen"
+ ],
+ "node/12509545828": [
+  "https://www.roentgenaarau.ch/",
+  "https://www.roentgenaarau.ch/fur-patienten/",
+  "https://www.roentgenaarau.ch/service/knochendichtemessung/"
+ ],
+ "node/12510209666": [
+  "https://www.radiologen-hannover.de/",
+  "https://www.radiologen-hannover.de/patienteninformationen-2027",
+  "https://www.radiologen-hannover.de/patientenportal/hilfe-faq",
+  "https://www.radiologen-hannover.de/patientenportal/hilfe-faq/e-mail-adresse-verifizieren"
+ ],
+ "node/12541538769": [
+  "https://augsburg.die-radiologie.de/praxen/mammazentrum-im-kammgarnquartier"
+ ],
+ "node/12548728301": [
+  "https://dr-schwarz-oswald.at/"
+ ],
+ "node/12560844086": [
+  "https://www.helios-gesundheit.de/standorte-angebote/ambulant/mvz-leipzig-telemannstrasse/"
+ ],
+ "node/12561013595": [
+  "https://www.alprad-radiologie.de/alprad-rosenheim"
+ ],
+ "node/12567051679": [
+  "https://potsdam-radiologie.de/",
+  "https://potsdam-radiologie.de/faq/",
+  "https://potsdam-radiologie.de/radiologie/knochendichtemessung/",
+  "https://potsdam-radiologie.de/radiologie/koerperfettanalyse-koerperaufbau/"
+ ],
+ "node/12572033142": [
+  "https://www.radiologie-lilienfeld.at/",
+  "https://radiologie-lilienfeld.at/untersuchungen/knochendichtemessung"
+ ],
+ "node/12584993417": [
+  "https://offen-mrt.de"
+ ],
+ "node/12609667680": [
+  "https://radiologie-bergstein.ch/",
+  "https://radiologie-bergstein.ch/angebot/",
+  "https://radiologie-bergstein.ch/angebot/computertomographie/",
+  "https://radiologie-bergstein.ch/angebot/digitales-roentgen/"
+ ],
+ "node/12670046946": [
+  "https://www.albertuszentrum.de",
+  "https://www.albertuszentrum.de/orthopaedie-moenchengladbach/dxa-knochendichtemessung/",
+  "https://www.albertuszentrum.de/orthopaedie-moenchengladbach/osteoporose-behandlung/",
+  "https://www.albertuszentrum.de/orthopaedie-moenchengladbach/patientenstimmen/"
+ ],
+ "node/12686795277": [
+  "https://rodiag.ch/"
+ ],
+ "node/12686795278": [
+  "https://rodiag.ch/"
+ ],
+ "node/12686843750": [
+  "https://rodiag.ch/"
+ ],
+ "node/12686894390": [
+  "https://rodiag.ch/"
+ ],
+ "node/12686898581": [
+  "https://rodiag.ch/"
+ ],
+ "node/12687051237": [
+  "https://rodiag.ch/"
+ ],
+ "node/12687074031": [
+  "https://rodiag.ch/"
+ ],
+ "node/12687105754": [
+  "https://rodiag.ch/"
+ ],
+ "node/12687108903": [
+  "https://rodiag.ch/"
+ ],
+ "node/12687108904": [
+  "https://rodiag.ch/"
+ ],
+ "node/12697315090": [
+  "https://www.radprax.de/ueber-radprax/standorte/arnsberg/"
+ ],
+ "node/12791237357": [
+  "http://www.ultraschall-uster.ch/"
+ ],
+ "node/12802123899": [
+  "https://www.radiologiepraxis-ulm.de/"
+ ],
+ "node/12803686917": [
+  "https://evidia.de/standorte/radiologie-unna"
+ ],
+ "node/12826392305": [
+  "https://www.steinbockdiagnostik.ch",
+  "https://www.steinbockdiagnostik.ch/fuer-patienten/"
+ ],
+ "node/12829045327": [
+  "https://radiologie-blankenese.de/",
+  "https://radiologie-blankenese.de/leistungen-tabea/",
+  "https://radiologie-blankenese.de/leistungen/"
+ ],
+ "node/12844356043": [
+  "https://rzm.de/radiologe-pet-ct-muenchen-zentrum/"
+ ],
+ "node/12870794671": [
+  "https://cinov.ch/"
+ ],
+ "node/12881815732": [
+  "https://aristra.de/standorte/mrt-muenster/"
+ ],
+ "node/12889161103": [
+  "https://www.foerde-radiologicum.de/standorte/preetz/"
+ ],
+ "node/12891887668": [
+  "https://www.radiologie-landau.de"
+ ],
+ "node/12893402201": [
+  "https://www.mammadiagnostik-kiel.de/",
+  "https://www.mammadiagnostik-kiel.de/allgemeine-corona-infos",
+  "https://www.mammadiagnostik-kiel.de/impfinformationen-zu-kindern",
+  "https://www.mammadiagnostik-kiel.de/infos-zu-biontec"
+ ],
+ "node/12965432868": [
+  "https://www.mammographie-screening-suedbaden.de/"
+ ],
+ "node/12966556933": [
+  "https://www.radiologie-prien.de"
+ ],
+ "node/12987449180": [
+  "https://www.rns.de/"
+ ],
+ "node/12989585338": [
+  "https://www.radiologie-muenchen-nymphenburg.de/"
+ ],
+ "node/12992889509": [
+  "https://diagnose-zentrum.at/"
+ ],
+ "node/13002622861": [
+  "http://www.mrt-dellbrueck.de/"
+ ],
+ "node/13002622862": [
+  "https://www.greenscan-koeln.de/"
+ ],
+ "node/13006253494": [
+  "https://www.praxisamberg.de"
+ ],
+ "node/13018650579": [
+  "https://mammo-thr.de",
+  "https://mammo-thr.de/aktuelles/gemeinsame-presseinformation-des-deutschen-krebsforschungszentrums-und-der-kooperationsgemeinschaft",
+  "https://mammo-thr.de/aktuelles/presseinformation-der-kooperationsgemeinschaft",
+  "https://mammo-thr.de/aktuelles/presseinformation-der-kooperationsgemeinschaft-10"
+ ],
+ "node/13021965502": [
+  "https://www.radiologie-saar.net/",
+  "https://www.radiologie-saar.net/home/linformation-des-patients/",
+  "https://www.radiologie-saar.net/home/patient-information/",
+  "https://www.radiologie-saar.net/knochendichtemessung-dxa/"
+ ],
+ "node/13022349831": [
+  "https://rodiag.ch/"
+ ],
+ "node/13039616893": [
+  "https://www.mrt-borussia-park.de/",
+  "https://www.mrt-borussia-park.de/leistungen/"
+ ],
+ "node/13062066101": [
+  "https://www.ddrjeremic.at/"
+ ],
+ "node/13112160126": [
+  "https://radiologiezentrum-leinetal.de",
+  "https://radiologiezentrum-leinetal.de/leistungen/"
+ ],
+ "node/13128867350": [
+  "https://www.mrtsofort.at/",
+  "https://www.mrtsofort.at/leistungen/"
+ ],
+ "node/13152918496": [
+  "https://wx7n82ll2.hier-im-netz.de/index.html"
+ ],
+ "node/13161997303": [
+  "https://livortho.ch",
+  "https://livortho.ch/conference-pro-sur-les-nouveautes-et-innovations-pour-les-patients-jeunes-atteints-darthrose-precoce-au-grand-hotel-les-endroits-a-la-chaux-de-fonds/",
+  "https://livortho.ch/conference-pro-sur-quelles-sont-les-nouveautes-et-innovations-pour-les-patients-jeunes-atteints-darthrose-precoce-a-la-clinique-cic-a-montreux/",
+  "https://livortho.ch/conference-publique-sur-les-nouveautes-dans-la-prise-en-charge-de-larthrose-du-genou-et-de-la-hanche-chez-les-jeunes-patients-a-lhopital-de-la-providence-a-neuchatel/"
+ ],
+ "node/13192865012": [
+  "https://www.med360grad.de/radiologie-in-germering/"
+ ],
+ "node/13234872604": [
+  "https://www.glg-gesundheit.de/standorte/medizinische-versorgungszentren-und-praxen/eberswalde/praxis-fuer-strahlentherapie-ralph-schrader"
+ ],
+ "node/13246065062": [
+  "https://strahleninstitut.de/",
+  "https://strahleninstitut.de/leistungen/knochendichtemessung",
+  "https://strahleninstitut.de/leistungen",
+  "https://strahleninstitut.de/leistungen/ct"
+ ],
+ "node/13249965101": [
+  "https://www.radiologen-hannover.de/",
+  "https://www.radiologen-hannover.de/patienteninformationen-2027",
+  "https://www.radiologen-hannover.de/patientenportal/hilfe-faq",
+  "https://www.radiologen-hannover.de/patientenportal/hilfe-faq/e-mail-adresse-verifizieren"
+ ],
+ "node/13273415471": [
+  "https://www.zrd.de",
+  "https://www.zrd.de/patienteninformationen/",
+  "https://www.zrd.de/leistungen/",
+  "https://www.zrd.de/stellenangebote/"
+ ],
+ "node/13278459969": [
+  "https://www.radiologie-sudenburg.de/standort/nuklearmedizin-stendal/"
+ ],
+ "node/13294097208": [
+  "https://www.boos-moog.de/standorte/radiologie-schrobenhausen/"
+ ],
+ "node/13294106909": [
+  "https://www.boos-moog.de/standorte/radiologie-manching/"
+ ],
+ "node/13343292103": [
+  "https://radiologie-hermagor.at/"
+ ],
+ "node/13363622991": [
+  "https://www.medpol.de/",
+  "https://www.medpol.de/leistungen",
+  "https://www.medpol.de/leistungen/ct-interventionen",
+  "https://www.medpol.de/leistungen/mrt-prostata"
+ ],
+ "node/13363794402": [
+  "https://www.radiologie-skerhut.de"
+ ],
+ "node/13380653922": [
+  "https://www.radiologie-muenchen.de/standorte/radiologie-oez-moosach/"
+ ],
+ "node/13436092133": [
+  "https://www.team-radiologie.ch/die-standorte/radiologie-nordost-in-altstaetten/"
+ ],
+ "node/13448841087": [
+  "https://www.diagnostikum-nuklearmedizin.de/"
+ ],
+ "node/13458399660": [
+  "https://www.brustdiagnostik-muenchen.de",
+  "http://www.brustdiagnostik-muenchen.de/untersuchungen/beratungsleistungen"
+ ],
+ "node/13480919276": [
+  "https://radiologie-praxis.com/standorte/kirchheimbolanden/"
+ ],
+ "node/13481520388": [
+  "https://imaging.at/floridsdorf"
+ ],
+ "node/13595287367": [
+  "https://quarz-healthcare.com"
+ ],
+ "node/13595339836": [
+  "https://praxis-amstudio.de/"
+ ],
+ "node/13595339837": [
+  "https://privatpraxis-amstudio.de/"
+ ],
+ "node/13654844020": [
+  "https://radiologie-dorsten.com"
+ ],
+ "node/13664997737": [
+  "https://www.rodiag.ch/willkommen/standorte/adliswil/"
+ ],
+ "node/13718143321": [
+  "https://www.lifelink-medical.com/standorte/lifelink-radiologie-bremen-sonneberger-str"
+ ],
+ "node/13767449255": [
+  "https://www.mvzkaiser.de/",
+  "https://www.mvzkaiser.de/aesthetische-medizin/faq/",
+  "https://www.mvzkaiser.de/dental/angstpatienten/",
+  "https://www.mvzkaiser.de/dental/faq/"
+ ],
+ "node/13810888422": [
+  "https://www.offener-mrt.com/",
+  "https://www.offener-mrt.com/blog/informationen/",
+  "https://www.offener-mrt.com/informationen/blick-hinter-die-kulissen-unser-praxisalltag/",
+  "https://www.offener-mrt.com/informationen/brustkrebs-frueher-erkennen-warum-die-mr-mammographie-so-wichtig-ist/"
+ ],
+ "node/13852522256": [
+  "https://gutemedizinleipzig.de/",
+  "https://gutemedizinleipzig.de/allgemeinmedizin/igel-leistungen/",
+  "https://gutemedizinleipzig.de/faq/"
+ ],
+ "node/13876152977": [
+  "https://www.ksa.ch/de/ksa-lenzburg/startseite/fachbereiche/radiologiezentrum-lenzburg"
+ ],
+ "node/13898001163": [
+  "https://www.radiologie-montabaur.de/",
+  "https://www.radiologie-montabaur.de/seite/359625/dxa.html",
+  "https://www.radiologie-montabaur.de/seite/359633/spezielle-angebote.html"
+ ],
+ "node/13920933703": [
+  "https://www.radiologie-mainz.de/de/standorte/standorte/radiologie-helix.php"
+ ],
+ "node/13926031440": [
+  "https://www.nucmedicum.de/mrt"
+ ],
+ "node/13949788999": [
+  "https://www.die-radiologen.de",
+  "https://www.die-radiologen.de/de/leistungen/knochendichtemessung.php",
+  "https://www.die-radiologen.de/de/service/patienteninfos/",
+  "https://www.die-radiologen.de/de/leistungen/"
+ ],
+ "node/14007862506": [
+  "https://www.radiologicum.wien/standorte/radiologie-1050-wien-radiologicum-margareten"
+ ],
+ "node/14019516191": [
+  "https://www.mein-dok.at/#kontakt"
+ ],
+ "node/14019573174": [
+  "https://www.idr-freiburg.de"
+ ],
+ "node/14019704319": [
+  "https://www.diagnostikzentrum-jena.de/"
+ ],
+ "node/14091866853": [
+  "https://www.radiologie-stp.at",
+  "https://www.radiologie-stp.at/untersuchungen/knochendichtemessung-dexa"
+ ],
+ "node/14100628642": [
+  "https://www.med360grad.de/radiologie-im-karl-olga-krankenhaus-stuttgart/"
+ ],
+ "node/14148915248": [
+  "https://roentgenottakring.at",
+  "https://www.roentgenottakring.at/leistungen/knochendichte-dexa",
+  "https://www.roentgenottakring.at/leistungen",
+  "https://www.roentgenottakring.at/leistungen/mammographie"
+ ],
+ "node/14220288508": [
+  "https://www.imamed.ch/",
+  "https://www.imamed.ch/angebot/knochendichte-dexa/",
+  "https://www.imamed.ch/angebot/",
+  "https://www.imamed.ch/angebot/ct/"
+ ],
+ "node/14232181563": [
+  "https://www.marienkrankenhaus.org/ambulante-angebote/",
+  "https://www.marienkrankenhaus.org/ambulante-angebote/ambulantes-therapiezentrum/",
+  "https://www.marienkrankenhaus.org/ambulante-angebote/ambulantes-therapiezentrum/ergotherapie/",
+  "https://www.marienkrankenhaus.org/ambulante-angebote/ambulantes-therapiezentrum/kursprogramm/"
+ ],
+ "node/14270328262": [
+  "https://salk.at/campus-cdk/roentgen-und-durchleuchtung-cdk"
+ ],
+ "node/14270328263": [
+  "https://salk.at/campus-cdk/mrt-cdk"
+ ],
+ "node/14270440678": [
+  "https://salk.at/campus-lkh/radiologie"
+ ],
+ "node/14270619388": [
+  "https://salk.at/campus-lkh/kinderroentgen"
+ ],
+ "node/14334194516": [
+  "https://www.mrt-dr-boewer.de/",
+  "https://www.mrt-dr-boewer.de/%C3%BCber-uns/ger%C3%A4te/digitales-hochleistungs-mrt/"
+ ],
+ "node/14335906362": [
+  "https://www.rnz-radiologie.de/"
+ ],
+ "node/14348089277": [
+  "https://nexmed.de",
+  "https://nexmed.de/fuer-patienten/",
+  "https://nexmed.de/fuer-patienten/haeufige-fragen/",
+  "https://nexmed.de/fuer-patienten/termin-buchen/"
+ ],
+ "node/14364910714": [
+  "https://www.radiologie-kaufbeuren.de/",
+  "https://www.radiologie-kaufbeuren.de/leistungen/knochendichte/",
+  "https://www.radiologie-kaufbeuren.de/patienteninformation/",
+  "https://www.radiologie-kaufbeuren.de/patienteninformation/aufklaerungs-und-frageboegen/"
+ ]
+}
